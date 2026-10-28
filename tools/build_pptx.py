@@ -22,7 +22,7 @@ import argparse, json, os, re, sys, copy, datetime, subprocess, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "config.local.json")
 DEFAULT_TEMPLATE = os.path.expanduser(
-    "~/Downloads/会社資料/ガイドライン・ブランド/"
+    "~/50_資料/10_会社資料/ガイドライン・ブランド/"
     "サイバーエージェント公式スライドガイドライン _ テンプレート[共有用].pptx"
 )
 # 複製元にする作例スライドの index (テンプレ内)
