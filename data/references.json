@@ -2,6 +2,126 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "little-website-co-2c853b",
+      "title": "Little Website Co.",
+      "url": "https://minimal.gallery/little-website-co/",
+      "shot": "https://iad.microlink.io/cl4lLiDuQH5SQeJe1MDsmWGCGH9nYBghQ7zoYo-6V-Rsequx-u63pKgPrk8B9iszQyAnDxotZyme683Ho3kupQ.png",
+      "whatsGood": "ミニマルギャラリー出典のエージェンシーサイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の抑制具合とグリッドの使い方を重点的に確認したい。",
+      "extract": "ニュートラルベースの配色トークン, 大きめ見出しのfont-size/line-height比, セクション間の余白スケール, シンプルなホバーアンダーライン, モノクロ or 2色限定のカラーパレット, コンテナ幅とマージンの比率",
+      "tags": [
+        "minimal",
+        "typography",
+        "agency",
+        "whitespace"
+      ],
+      "status": "inbox",
+      "date": "2026-10-28",
+      "added": "2026-10-29",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "stack-health-8e0484",
+      "title": "Stack Health",
+      "url": "https://www.lapa.ninja/post/stack-health/",
+      "shot": "https://iad.microlink.io/kGHH2bfgLLn3yfSrdBhKzJ-FRHlGPy-PW5knqYrl5xmQY-WUQKEpX6lQnP_AIB3tfjkxFaQdmKjuErKx9HxV9g.png",
+      "whatsGood": "ヘルス系SaaSに多いクリーンなダッシュボード的レイアウトや、データ可視化との調和を意識した配色・タイポが参考になる可能性がある。余白のリズムとカード間のグリッド構成を重点的に確認したい。",
+      "extract": "カードコンポーネントの影トークン, ヘルス系グリーン〜ティールの配色パレット, データラベル用小サイズタイポスケール, セクション間の余白スケール, プログレス・バッジUIパターン, CTAボタンのカラーコントラスト比",
+      "tags": [
+        "saas",
+        "dashboard",
+        "minimal",
+        "health",
+        "clean"
+      ],
+      "status": "inbox",
+      "date": "2026-10-28",
+      "added": "2026-10-29",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "grail-ffe593",
+      "title": "Grail",
+      "url": "https://www.lapa.ninja/post/grail/",
+      "shot": "https://iad.microlink.io/u6pt7-6R4HXrADf0t-FoiZJNn0T0q8CbkotPYqjBzhXBuwt4sAwDOJoyynYvhI0IZJu0ODiTd2AtIcBDDb26LQ.png",
+      "whatsGood": "「Grail」というブランド名からプレミアム感を打ち出したサイトと推測され、配色の洗練度（ゴールド・ニュートラル系の可能性）とタイポグラフィの格調を重点的に確認したい。余白の取り方やセクション間のリズムにも高級ブランド特有のゆとりが見られる可能性が高い。",
+      "extract": "--color-accent-gold, --font-display-serif, --spacing-section-xl, --letter-spacing-hero, --shadow-subtle-elevation, --border-radius-sharp",
+      "tags": [
+        "premium",
+        "editorial",
+        "typography",
+        "minimal",
+        "dark"
+      ],
+      "status": "inbox",
+      "date": "2026-10-28",
+      "added": "2026-10-29",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-mappy-2016db",
+      "title": "Website Inspiration: mappy",
+      "url": "https://onepagelove.com/mappy",
+      "shot": "",
+      "whatsGood": "スクロールに連動して背景が切り替わるScrolljackingとキーボード操作対応のインタラクションが見どころ。macOSプロダクトのデモとして、スクロール進行に合わせた画面遷移やステップ表示のリズムを観察すると参考になる。",
+      "extract": "scroll-driven background transition tokens, step-indicator spacing, product-screenshot frame shadow, keyboard-nav focus ring style, long-scroll section padding scale, CTA lifetime-deal badge",
+      "tags": [
+        "interactive",
+        "scrolljacking",
+        "motion",
+        "product",
+        "minimal",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-10-28",
+      "added": "2026-10-29",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-eight-shot-70457a",
+      "title": "Website Inspiration: Eight Shot",
+      "url": "https://onepagelove.com/eight-shot",
+      "shot": "",
+      "whatsGood": "ダークモード×ポラロイド風コラージュの組み合わせから、写真を活かすカード余白・影の付け方を観察すると参考になりそう。ロングスクロール構成でのプロダクトデモとカスタマーレビューの配置リズムも確認したい。",
+      "extract": "dark-background-token, polaroid-card-shadow, collage-grid-layout, review-card-spacing, product-demo-scroll-section, photo-frame-border-radius",
+      "tags": [
+        "dark",
+        "editorial",
+        "card",
+        "longscroll",
+        "photography",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-10-28",
+      "added": "2026-10-29",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "homeroom-ebbfd9",
+      "title": "Homeroom",
+      "url": "https://www.lapa.ninja/post/homeroom/",
+      "shot": "",
+      "whatsGood": "教育系サービスと思われるため、親しみやすい配色と読みやすいタイポグラフィの組み合わせに注目。余白の取り方やセクション区切りのリズム感が参考になる可能性がある。",
+      "extract": "friendly-color-palette, readable-body-typography, section-spacing-rhythm, card-layout-pattern, cta-button-style, warm-neutral-background",
+      "tags": [
+        "minimal",
+        "editorial",
+        "warm",
+        "clean"
+      ],
+      "status": "inbox",
+      "date": "2026-10-25",
+      "added": "2026-10-29",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "puente-82b100",
       "title": "pu—ente",
       "url": "https://minimal.gallery/pu-ente/",
