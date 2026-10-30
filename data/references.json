@@ -2,6 +2,126 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "vasiliy-kiselev-696537",
+      "title": "Vasiliy Kiselev",
+      "url": "https://minimal.gallery/vasiliy-kiselev/",
+      "shot": "https://iad.microlink.io/YrzwIYMWw_y2fMUJXZz4ajF2MdQyjYf1gHFPrlsvt4Rh0Afufw-DQnDKPNq-oZ2_Jr1WaQfjm-yp0Dfs7-pZ3w.png",
+      "whatsGood": "ミニマルギャラリー掲載のポートフォリオとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。個人ポートフォリオゆえ一貫したパーソナルブランドカラーや書体選びに注目したい。",
+      "extract": "ベーストーンの配色ペア, 見出し用セリフ or サンセリフの font-family 指定, letter-spacing トークン, セクション間の余白スケール, ホバー時のテキストアニメーション, グリッドのカラム比率",
+      "tags": [
+        "minimal",
+        "portfolio",
+        "typography",
+        "whitespace"
+      ],
+      "status": "inbox",
+      "date": "2026-10-29",
+      "added": "2026-10-30",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "playfolly-b2e6d2",
+      "title": "Playfolly",
+      "url": "https://www.lapa.ninja/post/playfolly/",
+      "shot": "https://iad.microlink.io/BqeGWKZdoj6hz4mQfFyPMwUqKO2AT-KsQJroHO9jcBKXCBgr79wikDuPlMtU2rNSRUkW7wbQvfLXhY7HpABGBg.png",
+      "whatsGood": "「Playfolly」という名称からプレイフルでキャラクター性の強いビジュアルが想定される。カラーパレットの遊び心ある組み合わせと、ブランドトーンを伝えるタイポグラフィの選び方を重点的に確認したい。",
+      "extract": "playful color palette, display font pairing, rounded corner radius, character illustration integration, section background color blocks, CTA button style",
+      "tags": [
+        "playful",
+        "colorful",
+        "branding",
+        "illustration",
+        "typography"
+      ],
+      "status": "inbox",
+      "date": "2026-10-29",
+      "added": "2026-10-30",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-voice-tag-gods-a09fab",
+      "title": "Website Inspiration: Voice Tag Gods",
+      "url": "https://onepagelove.com/voice-tag-gods",
+      "shot": "https://iad.microlink.io/3nvfmBiQFM2-BLh6MYk5jgDSNiQSbVWonWrWPgP--5m1TKrv5MLfwRg7P-z70KLsElQ5J3RX14JY4ek3642_4g.png",
+      "whatsGood": "DJやボイスオーバー向けマーケットプレイスとして、音楽プレイヤーUIや波形ビジュアライザーの配色・形状トリートメントに注目すると参考になりそう。ロングスクロール構成でのセクションリズムとレーティング表示のコンポーネント設計も確認する価値がある。",
+      "extract": "media-player-color-scheme, waveform-accent-color, rating-star-component, card-hover-depth-shadow, long-scroll-section-spacing, marketplace-badge-style",
+      "tags": [
+        "dark",
+        "audio",
+        "marketplace",
+        "motion",
+        "editorial",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-10-29",
+      "added": "2026-10-30",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-angelo-21fb7d",
+      "title": "Website Inspiration: Angelo",
+      "url": "https://onepagelove.com/angelo",
+      "shot": "https://iad.microlink.io/DvdM5rF0_oRIEX0Hr9DekICghaUu6tbn2XEVUb3YpuzMfHzkvJG-5D_VAxVpIb0T3iV2jo54yCrgavckY6w-GA.png",
+      "whatsGood": "DeFi×ブランドアイデンティティを持つデザイナーポートフォリオとして、Web3文脈の配色（ダーク基調＋アクセントカラー）とスクロール連動のインタラクションに注目すると参考になりそう。ロングスクロール構成でのセクション間リズムの取り方も確認したい。",
+      "extract": "dark background token, accent color for Web3 (electric/neon系), scroll-triggered animation timing, section spacing scale, hero typography sizing, card depth (shadow or glass)",
+      "tags": [
+        "dark",
+        "web3",
+        "interactive",
+        "motion",
+        "editorial",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-10-29",
+      "added": "2026-10-30",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "moving-parts-5d641e",
+      "title": "Moving Parts",
+      "url": "https://www.lapa.ninja/post/moving-parts/",
+      "shot": "https://iad.microlink.io/v5-H8iDbeVSd4Ji8DOG0dx_F5E-Fkb_lbOaGlW4031AMN6ekYd56SN9YnAQPZXBIMIYYGkhaYTLH63tG9SEaxA.png",
+      "whatsGood": "「Moving Parts」というタイトルからモーションやインタラクティブな要素が中心と推測される。アニメーションのタイミング・イージング設計と、動きを引き立てる余白のリズム感を重点的に確認したい。",
+      "extract": "motion-easing-tokens, animation-duration-scale, whitespace-rhythm, kinetic-typography, scroll-trigger-pattern, transition-curve-variables",
+      "tags": [
+        "motion",
+        "interactive",
+        "kinetic",
+        "animation"
+      ],
+      "status": "inbox",
+      "date": "2026-10-25",
+      "added": "2026-10-30",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "typesafe-ai-35be0c",
+      "title": "TypeSafe AI",
+      "url": "https://www.lapa.ninja/post/typesafe-ai/",
+      "shot": "",
+      "whatsGood": "「TypeSafe AI」というプロダクト名からコード・型安全性を訴求する開発者向けSaaSと推測。テクニカルな信頼感を伝えるモノスペースフォントの使い方や、ダークベースにアクセントカラーを効かせたコントラスト設計が参考になりそう。",
+      "extract": "monospace font stack, dark background token, syntax-highlight accent colors, subtle grid/dot pattern, CTA button with glow effect, muted surface color for code blocks",
+      "tags": [
+        "dark",
+        "developer",
+        "typography",
+        "minimal",
+        "saas"
+      ],
+      "status": "inbox",
+      "date": "2026-10-25",
+      "added": "2026-10-30",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "little-website-co-2c853b",
       "title": "Little Website Co.",
       "url": "https://minimal.gallery/little-website-co/",
