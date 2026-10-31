@@ -2,6 +2,125 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "enode-520f06",
+      "title": "Enode",
+      "url": "https://minimal.gallery/enode/",
+      "shot": "https://iad.microlink.io/ZXawq3-uiHfyP648h4O_dCH1rZBEvKLlB0_M_Q71MFv3Hp4pRF4tbDw1U0T7dM1jeCv3S7MoWDTIoUTAiwFPvQ.png",
+      "whatsGood": "SaaSらしいクリーンな情報整理と余白のリズムに注目。ミニマルギャラリー掲載のため、抑制された配色とタイポグラフィの扱いが参考になる可能性が高い。",
+      "extract": "neutral color palette, generous section padding, sans-serif type scale, subtle card elevation, grid-based feature layout, muted accent color",
+      "tags": [
+        "minimal",
+        "saas",
+        "clean",
+        "typography"
+      ],
+      "status": "inbox",
+      "date": "2026-10-31",
+      "added": "2026-10-31",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-mathias-adolfsso-e44b30",
+      "title": "Website Inspiration: Mathias Adolfsson",
+      "url": "https://onepagelove.com/mathias-adolfsson",
+      "shot": "https://iad.microlink.io/mx7iOia_lr104W1LwK7mrzqWm7HzkGlCqFP32p3kVAY9RojLm6HJHFwHednkA1C6aBqzlx11qvtQ35RWjBCbdQ.png",
+      "whatsGood": "スウェーデン人インタラクションデザイナーのポートフォリオとして、WebGLを活用した没入感のある演出と、アクセシビリティを両立させている点に注目。インタラクションのトリガーやホバー時のフィードバックの設計が参考になりそう。",
+      "extract": "WebGLベースの背景エフェクト用トークン, インタラクティブ要素のhover-transition-duration, アクセシブルなフォーカスリングスタイル, ポートフォリオ向けヒーローレイアウト比率, モーション軽減対応のprefers-reduced-motionフォールバック, フリーランス向けシンプルナビゲーション構造",
+      "tags": [
+        "motion",
+        "webgl",
+        "interactive",
+        "accessibility",
+        "portfolio",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-10-31",
+      "added": "2026-10-31",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "thursdays-child-ed5423",
+      "title": "Thursday’s Child",
+      "url": "https://minimal.gallery/thursdays-child/",
+      "shot": "https://iad.microlink.io/RG47m5N5TJepR1tiwa1m2G-0pgBSzAHOwA-fq9oq5tVyKFGQYf2sVx3Wr_QuZVYM2AYrExpGQhdsbJmN4Y0Gwg.png",
+      "whatsGood": "ミニマルギャラリー掲載のエージェンシー／プロダクションスタジオサイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の抑制度合いとグリッドの骨格を中心に確認したい。",
+      "extract": "large-heading-font-size, letter-spacing-loose, section-padding-vertical, muted-background-color, type-scale-ratio, grid-column-gap",
+      "tags": [
+        "minimal",
+        "editorial",
+        "typography",
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-10-30",
+      "added": "2026-10-31",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-kelvin-c7471a",
+      "title": "Website Inspiration: Kelvin",
+      "url": "https://onepagelove.com/kelvin",
+      "shot": "https://iad.microlink.io/O-zEjRKVef3boZUJ4YWK0UclK-yG8FuTDDt1HQFZl-EpGLKzHgeamKf60RLZKhtqVNu0v0sLCSyORWLX37f7EA.png",
+      "whatsGood": "DJアーティスト系サイトとして、ダークベースの配色とタイムテーブル・スケジュール表示のレイアウト構成が参考になりそう。ロングスクロール構造におけるセクション間のリズムと余白の取り方にも注目したい。",
+      "extract": "dark background color token, schedule/timetable grid layout, section vertical rhythm spacing, accent color for event highlights, long-scroll section divider style, accessible contrast ratio pairing",
+      "tags": [
+        "dark",
+        "editorial",
+        "music",
+        "layout",
+        "accessibility",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-10-30",
+      "added": "2026-10-31",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "replay-a1d215",
+      "title": "Replay",
+      "url": "https://www.lapa.ninja/post/replay-3/",
+      "shot": "https://iad.microlink.io/q_UldXlbhduAMl9Fuh6V2yCmPpN3ZSK-e_2FwtGCrdnMj3Tcv-lNqNdaf05bjG-7uTKatAdqJuQH2oKNFnbNlA.png",
+      "whatsGood": "「Replay」というプロダクト名とLapa Ninja掲載実績から、動画・録画系SaaSのランディングページと推測される。プレイバックUIに特有のタイムライン表現やアクセントカラーの使い方、CTAボタン周辺の余白設計を確認しておくとよい。",
+      "extract": "accent-color-video, cta-button-radius, timeline-component-color, hero-section-spacing, dark-surface-bg, icon-play-sizing",
+      "tags": [
+        "dark",
+        "saas",
+        "minimal",
+        "product"
+      ],
+      "status": "inbox",
+      "date": "2026-10-21",
+      "added": "2026-10-31",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "sentient-foundation-46cf77",
+      "title": "Sentient Foundation",
+      "url": "https://www.lapa.ninja/post/sentient-foundation/",
+      "shot": "",
+      "whatsGood": "「Sentient Foundation」という名称からAI・テック系の洗練されたブランドサイトが想定される。ニュートラルまたはダークベースの配色と、知性を感じさせるタイポグラフィの組み合わせを重点的に確認したい。",
+      "extract": "ダークベース背景トークン, アクセントカラー(青〜紫系グラデ), セリフ×サンセリフの混在タイポ, セクション間の大きめ余白リズム, グロー系シャドウ, グリッドベースのヒーローレイアウト",
+      "tags": [
+        "dark",
+        "ai",
+        "typography",
+        "gradient",
+        "minimal"
+      ],
+      "status": "inbox",
+      "date": "2026-10-19",
+      "added": "2026-10-31",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "vasiliy-kiselev-696537",
       "title": "Vasiliy Kiselev",
       "url": "https://minimal.gallery/vasiliy-kiselev/",
