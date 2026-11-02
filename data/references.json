@@ -2,6 +2,126 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "philipp-hafner-4543ac",
+      "title": "Philipp Hafner",
+      "url": "https://minimal.gallery/philipp-hafner/",
+      "shot": "https://iad.microlink.io/sd9cAEMye-phr8on7hW6f6iaPSCBNmsylkLA6mutfC36y1v1K5OQpwoIfGEbDynxWOY0-TEhMC0nvkZy_xs3-A.png",
+      "whatsGood": "写真ポートフォリオとしてのグリッドレイアウトと余白のバランス、およびタイポグラフィの選択（セリフ/サンセリフの使い分け）が参考になりそう。minimal.gallery掲載作品らしくノイズを排した配色設計にも注目したい。",
+      "extract": "image-grid-gap, portfolio-type-scale, neutral-color-palette, caption-font-size, whitespace-section-padding, hover-overlay-opacity",
+      "tags": [
+        "minimal",
+        "photography",
+        "editorial",
+        "typography",
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-01",
+      "added": "2026-11-02",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "tines-c9133a",
+      "title": "Tines",
+      "url": "https://www.lapa.ninja/post/tines-3/",
+      "shot": "https://iad.microlink.io/kO787a9E3txhXatCUFtUm7lOAWW0M3Kgr3AA_bm7whsBr23-mydOqy5Dl0enYBhWwc6j7uNfSahOgcDZr0rY_A.png",
+      "whatsGood": "SaaSプロダクト系のランディングページとして、情報密度と余白のバランスおよびタイポグラフィの階層設計が参考になる可能性が高い。配色はニュートラルベースにアクセントカラーを効かせた構成かどうかを確認したい。",
+      "extract": "font-size scale, section-padding rhythm, accent-color token, card border-radius, hero layout grid, muted-text color",
+      "tags": [
+        "saas",
+        "minimal",
+        "typography",
+        "light"
+      ],
+      "status": "inbox",
+      "date": "2026-11-01",
+      "added": "2026-11-02",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-suporte-b6915c",
+      "title": "Website Inspiration: SUPORTE",
+      "url": "https://onepagelove.com/suporte",
+      "shot": "https://iad.microlink.io/EObU6eBc677C1hKszo4i2gkDHqzHj8ymmFFx2s7KyzYtqGNBXUwEmisUWkTQJr30uq1Shguh7q10GisWgajkbQ.png",
+      "whatsGood": "ブラジル発のブティック型デジタルエージェンシーらしく、ブランドアイデンティティと多業種対応(ファッション・PR・イベント)を一枚のロングスクロールで見せる構成が参考になる。配色のメリハリとセクション間のリズム感、多言語切替UIの処理方法に注目したい。",
+      "extract": "section-divider spacing token, multilingual toggle component, long-scroll section rhythm, brand-accent color pair, editorial heading scale, card layout for multi-industry showcase",
+      "tags": [
+        "editorial",
+        "agency",
+        "multilingual",
+        "longscroll",
+        "branding",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-01",
+      "added": "2026-11-02",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-christoph-mandl-b49b20",
+      "title": "Website Inspiration: Christoph Mandl",
+      "url": "https://onepagelove.com/christoph-mandl",
+      "shot": "https://iad.microlink.io/7GbXFbbOfBqL4sO84-SclqYHb27FF1Go1brCbBnfqcRKntOYdMvEMyA01ZkA0QGVo50y3kc7Akf2znOoMZqWfw.png",
+      "whatsGood": "グラフィック・プロダクト・フォトグラフィーを横断するデザイナーのポートフォリオとして、スクロールギャラリーのリズムと余白の取り方が参考になりそう。ドイツ語圏らしい几帳面なグリッドとタイポグラフィの組み合わせにも注目したい。",
+      "extract": "scrolling-gallery-gap, section-vertical-rhythm, portfolio-grid-columns, type-scale-display, brand-identity-card-layout, long-scroll-anchor-spacing",
+      "tags": [
+        "editorial",
+        "minimal",
+        "typography",
+        "portfolio",
+        "grid",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-10-31",
+      "added": "2026-11-02",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "chande-bootcamp-f19380",
+      "title": "Chande Bootcamp",
+      "url": "https://www.lapa.ninja/post/chande-bootcamp/",
+      "shot": "https://iad.microlink.io/BTvdrmamOkDkNW8cPPjwZyDDLyqSYHfqu6l9LN5EV_tLf0WCu5RN6eoWLYbpziM3t4xz299FURss8224LdNWIQ.png",
+      "whatsGood": "ブートキャンプ系サービスのランディングページとして、力強いヒーローセクションの配色・タイポグラフィの重量感と、CTA周辺の余白設計が参考になる可能性が高い。エネルギッシュなブランドトーンをどう視覚的に表現しているかに注目。",
+      "extract": "ヒーローセクションの背景カラートークン, 見出しフォントウェイト(太字系), CTAボタンの色・角丸・パディング, セクション間の余白スケール, アクセントカラー",
+      "tags": [
+        "bold",
+        "landing",
+        "energetic",
+        "minimal"
+      ],
+      "status": "inbox",
+      "date": "2026-10-17",
+      "added": "2026-11-02",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "pressed-objects-32a91f",
+      "title": "Pressed Objects",
+      "url": "https://www.lapa.ninja/post/pressed-objects/",
+      "shot": "",
+      "whatsGood": "「Pressed Objects」という名称からフラットに押しつぶしたような立体表現や物理的質感を活かしたビジュアルが特徴的と推測される。影の落とし方・ハイライトの入れ方など、オブジェクトに深みを与えるレイヤー技法を重点的に確認したい。",
+      "extract": "pressed-shadow token, inset-box-shadow, tactile-surface-gradient, object-depth-layer, highlight-overlay-opacity, emboss-border-radius",
+      "tags": [
+        "tactile",
+        "depth",
+        "shadow",
+        "minimal",
+        "3d"
+      ],
+      "status": "inbox",
+      "date": "2026-10-11",
+      "added": "2026-11-02",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "enode-520f06",
       "title": "Enode",
       "url": "https://minimal.gallery/enode/",
