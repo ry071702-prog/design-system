@@ -2,6 +2,115 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "ardor-retro-computer-e676c5",
+      "title": "Ardor Retro Computer",
+      "url": "https://minimal.gallery/ardor-retro-computer/",
+      "shot": "https://iad.microlink.io/AM8_HVhI5wHwF_0Iqk19yAXp94iI-vL6PanVV0j9wC78SJMrsvRXydRi6nu2FzZoejUlLQLn8DJxQlfe8zrLeA.png",
+      "whatsGood": "レトロコンピュータ×AIというギャップのあるコンセプトから、モノスペースフォントやスキャンライン・ターミナル風UIの使い方が参考になりそう。minimal.galleryへの掲載を踏まえると、ノイズや粒感を抑えたミニマルな仕上げとの両立に注目したい。",
+      "extract": "monospace font stack, terminal-green / amber accent color token, scanline overlay texture, retro CRT border-radius + box-shadow, muted dark background palette, pixel-grid or dot-grid pattern",
+      "tags": [
+        "retro",
+        "dark",
+        "typography",
+        "minimal",
+        "saas",
+        "ai"
+      ],
+      "status": "inbox",
+      "date": "2026-11-03",
+      "added": "2026-11-03",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-made-by-igor-f5c7f3",
+      "title": "Website Inspiration: Made by Igor",
+      "url": "https://onepagelove.com/made-by-igor",
+      "shot": "https://iad.microlink.io/Tf7y-RdaQSsRvhqYL9ptC_hFD4DhpK7YLqVKxMtKiOM12KGktSMIbA3vdyjSjYeDwCa83iJWxctb7yBx6w0atg.png",
+      "whatsGood": "WebGLとインタラクションを駆使したスクロール演出に注目。スクロール連動のモーションリズムやWebGLエフェクトの使い方がトークン設計のヒントになりそう。",
+      "extract": "scroll-driven animation timing, WebGL overlay blend-mode, interactive hover state, long-scroll section spacing, motion easing curve, depth layer z-index scale",
+      "tags": [
+        "motion",
+        "interactive",
+        "webgl",
+        "dark",
+        "scroll",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-03",
+      "added": "2026-11-03",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "kalok-yeung-8a0504",
+      "title": "Kalok Yeung",
+      "url": "https://minimal.gallery/kalok-yeung/",
+      "shot": "https://iad.microlink.io/NgZDLVik6i4h8cfytrwBvZRQFarLuNTiRslXmytGlRP-TSkME6DX6mpw6jmQuB2bIeBRtcT3CsaqB8RgbJTT_w.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-02",
+      "added": "2026-11-04",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "bem-8753ea",
+      "title": "bem",
+      "url": "https://www.lapa.ninja/post/bem/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-02",
+      "added": "2026-11-04",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-badgey-cd7fe0",
+      "title": "Website Inspiration: Badgey",
+      "url": "https://onepagelove.com/badgey",
+      "shot": "https://iad.microlink.io/5oAepUIFWix3WxwzEP1OTupeGdARx23SY3ijtbDNdI4FNN1D1nq9Ui7NObuRy_MZV8eQX5IwgnfWKPyH9b71uQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "animations"
+      ],
+      "status": "inbox",
+      "date": "2026-11-02",
+      "added": "2026-11-04",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "slush-b910db",
+      "title": "Slush",
+      "url": "https://www.lapa.ninja/post/slush/",
+      "shot": "https://iad.microlink.io/M-TwF7iK3uZEQ-rin15YeF4H_NFWKqVlT3HfbMq5HXjZn0edEoFwdViZqt6S6hfpdDxV3BkptGrvHRBhVbPKdg.png",
+      "whatsGood": "テックカンファレンス系サイトに多いダークベース×アクセントカラーの配色と、大胆なディスプレイタイポグラフィの扱い方を確認しておくとよい。余白のリズムとグリッドの切り方がブランド感を左右しているはず。",
+      "extract": "dark-background-token, accent-color-vibrant, display-font-size-scale, section-spacing-large, grid-asymmetric-layout, cta-button-contrast",
+      "tags": [
+        "dark",
+        "typography",
+        "editorial",
+        "bold",
+        "event"
+      ],
+      "status": "inbox",
+      "date": "2026-11-01",
+      "added": "2026-11-04",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "philipp-hafner-4543ac",
       "title": "Philipp Hafner",
       "url": "https://minimal.gallery/philipp-hafner/",
