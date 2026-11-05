@@ -2,6 +2,126 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "registered-commons-071d42",
+      "title": "Registered Commons",
+      "url": "https://minimal.gallery/registered-commons/",
+      "shot": "https://iad.microlink.io/_QvdcWAF7BpGl5sEbTPukHUA3euUSBm9ughYnh6dRdjWvkhTYMGbyhJPxv5pCyL6rBt0Xrir_xSzHILcvvcVNQ.png",
+      "whatsGood": "ミニマルギャラリー掲載のブランディング・エージェンシーサイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の抑制とグリッドの使い方を中心に観察したい。",
+      "extract": "ニュートラルベースの配色トークン, 大きめのセリフまたはサンセリフ見出しサイズスケール, 広めのセクション余白(padding-block), グリッドカラム定義, ボーダーを使った区切りパターン, テキストカラーの階層(primary/secondary/muted)",
+      "tags": [
+        "minimal",
+        "branding",
+        "typography",
+        "editorial",
+        "neutral",
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-04",
+      "added": "2026-11-05",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-pete-sena-9290c6",
+      "title": "Website Inspiration: Pete Sena",
+      "url": "https://onepagelove.com/pete-sena",
+      "shot": "https://iad.microlink.io/Rpc_iTglKGPudCjwC2lftuInt4TowxXKj6YSZlRNx-esSMFzYNTu56Kjmx6x28y4UX3e8ZdjstuzBNss2p8-Qw.png",
+      "whatsGood": "クリエイティブディレクター兼起業家の個人ブランドサイトとして、強いタイポグラフィ階層とロングスクロール時のリズム設計が参考になりそう。AIやVCコンサルという多面的な肩書きをどう視覚的に整理しているかレイアウト構成に注目。",
+      "extract": "hero-typography-scale, section-rhythm-spacing, personal-brand-color-palette, scroll-driven-section-transition, multi-role-identity-layout, podcast-card-component",
+      "tags": [
+        "editorial",
+        "personal-brand",
+        "longscroll",
+        "typography",
+        "dark",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-04",
+      "added": "2026-11-05",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "byotōne-58beb4",
+      "title": "Byotōne",
+      "url": "https://www.lapa.ninja/post/byot-ne/",
+      "shot": "https://iad.microlink.io/YB8qjdPymMbGZFBypjraZKuNl5hV-ifIhLlR_MCD0ouqjo5uggDuvkXdVp7InzMJZv5bZh8HQOOgsBeDNZWVYQ.png",
+      "whatsGood": "音楽・サウンド系プロダクトと思われるため、ダークベースの配色とタイポグラフィの力強さに注目すると良い。余白のリズムが音楽的テンポを視覚化している可能性がある。",
+      "extract": "dark-background-token, bold-display-typeface, high-contrast-accent-color, generous-section-spacing, minimal-ui-chrome, monochromatic-palette",
+      "tags": [
+        "dark",
+        "minimal",
+        "typography",
+        "bold",
+        "audio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-03",
+      "added": "2026-11-05",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "berd-d84d64",
+      "title": "Berd",
+      "url": "https://www.lapa.ninja/post/berd/",
+      "shot": "https://iad.microlink.io/hjXsQW87rdBnUczV9vDs0NM4-AS7U8qzMpqYWx-KieS-34gnfzu9O6MMcr97ywlLUdPe1qIqwD7T6e0-TUXxeQ.png",
+      "whatsGood": "Lapa Ninja掲載のプロダクト・ブランド系サイトと推測され、ロゴまわりのタイポグラフィ処理とヒーローセクションの余白設計が参考になりそう。配色のシンプルさとブランドカラーの使い方を中心に確認したい。",
+      "extract": "brand-color token, hero-spacing scale, heading-font-size fluid, logo-lockup margin, section-padding rhythm, cta-button radius",
+      "tags": [
+        "minimal",
+        "branding",
+        "typography",
+        "clean"
+      ],
+      "status": "inbox",
+      "date": "2026-11-03",
+      "added": "2026-11-05",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "specs-33262f",
+      "title": "Specs",
+      "url": "https://www.lapa.ninja/post/specs/",
+      "shot": "https://iad.microlink.io/jKS9dwqSUlaUU7LhQQghlGpe5PhWL0jqcwENxTBTksXcascPzP8J0y_fZvueZf3eeOJTdwkNPWPcyOKklwNIOQ.png",
+      "whatsGood": "「Specs」というプロダクト名からスペック・仕様表示系UIの可能性が高く、データの読みやすさを支えるタイポグラフィの階層設計と余白のリズムを確認しておくとよい。テーブルやリスト要素のグリッド構成も参考になるかもしれない。",
+      "extract": "monospace font stack, data-table row spacing, label/value pair layout, muted text color token, section divider style, tight line-height scale",
+      "tags": [
+        "minimal",
+        "typography",
+        "data",
+        "clean"
+      ],
+      "status": "inbox",
+      "date": "2026-10-11",
+      "added": "2026-11-05",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "ascension-dd29b9",
+      "title": "Ascension",
+      "url": "https://www.lapa.ninja/post/ascension/",
+      "shot": "",
+      "whatsGood": "「Ascension」というタイトルから上昇・浮遊感を表現したビジュアルが期待される。グラデーションの方向性や余白のリズム、奥行きを生む影・光の使い方を重点的に確認したい。",
+      "extract": "vertical-gradient-token, floating-shadow, spacious-section-padding, accent-glow-color, elevation-layer, hero-typography-scale",
+      "tags": [
+        "dark",
+        "gradient",
+        "elevation",
+        "minimal",
+        "motion"
+      ],
+      "status": "inbox",
+      "date": "2026-10-11",
+      "added": "2026-11-05",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "ardor-retro-computer-e676c5",
       "title": "Ardor Retro Computer",
       "url": "https://minimal.gallery/ardor-retro-computer/",
