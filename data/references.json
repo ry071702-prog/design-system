@@ -2,6 +2,120 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "melike-turgut-0cfd6c",
+      "title": "Melike Turgut",
+      "url": "https://minimal.gallery/melike-turgut/",
+      "shot": "https://iad.microlink.io/YIyMy4vzczeFvSfAXxWG3CwuOypYd0Ht4BmiM3sqhnTQV1H7Z1-kmQbbCm57tgADR9rU337HcpXZeW61hePCXQ.png",
+      "whatsGood": "ミニマルギャラリー掲載のポートフォリオとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。個人ポートフォリオならではの一貫したトーン&マナー（フォント選定・行間・カラーパレットの絞り込み）を観察したい。",
+      "extract": "ベースフォントサイズと行間トークン, 見出し用セリフ or サンセリフの組み合わせ, 最小限のカラーパレット(2〜3色), セクション間の余白スケール, グリッドカラム幅の定義, ホバー時のテキスト装飾パターン",
+      "tags": [
+        "minimal",
+        "typography",
+        "portfolio",
+        "whitespace"
+      ],
+      "status": "inbox",
+      "date": "2026-11-06",
+      "added": "2026-11-07",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-jungle-d5b8be",
+      "title": "Website Inspiration: JUNGLE",
+      "url": "https://onepagelove.com/jungle",
+      "shot": "https://iad.microlink.io/ZjL_XQNwxsveSUkCeEKzy6hR-zRY5uJligzVMznOo-14rT167AJeVcHw9Bey57JxVmVPxCgQiYyW-qeZYXx_hQ.png",
+      "whatsGood": "クリエイティブスタジオのポートフォリオらしく、ドラッグ可能なインタラクションとポートフォリオフィルターの実装が注目点。スイス発のグラフィックデザイン事務所らしいグリッドの厳密さと大胆なタイポグラフィの組み合わせを確認したい。",
+      "extract": "draggable card interaction, portfolio filter transition, swiss-grid layout, bold display typography scale, neutral-to-accent color pairing, cursor custom style",
+      "tags": [
+        "interactive",
+        "editorial",
+        "minimal",
+        "portfolio",
+        "typography",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-06",
+      "added": "2026-11-07",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "carter-ogunsola-f1b246",
+      "title": "Carter Ogunsola",
+      "url": "https://minimal.gallery/carter-ogunsola/",
+      "shot": "https://iad.microlink.io/84uQ6LOupEawxneOthQof6c7kbFtmsO9j_IXCu1F4CM4rXavDzPX9kzL1jnp8noC3FPUu6SISuHSmP2aDl4ugQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-05",
+      "added": "2026-11-07",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "tenderworld-77dfb1",
+      "title": "tenderworld",
+      "url": "https://www.lapa.ninja/post/tenderworld/",
+      "shot": "https://iad.microlink.io/86Tsn_zOcwW90tUrPwNedrLaNfwB1cOAqB0K1ZjVoY2-7Pd1-P9Nl7hJIwJDY81Ri6M-h2dfUEF46VxunBbFEQ.png",
+      "whatsGood": "「tender」という語感からオーガニック・やわらかい配色やセリフ系タイポの使い方に注目すると参考になりそう。余白の取り方やテクスチャの扱いにブランドの温度感が出ている可能性が高い。",
+      "extract": "ソフトパレット(アースカラー・ペールトーン), セリフ×サンセリフの組み合わせ, 大きめ行間によるゆったりしたリズム, テクスチャオーバーレイ, 控えめなホバーアニメーション, 広めのセクション余白",
+      "tags": [
+        "organic",
+        "editorial",
+        "soft",
+        "typography",
+        "minimal"
+      ],
+      "status": "inbox",
+      "date": "2026-11-05",
+      "added": "2026-11-07",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "dessn-4c6cc5",
+      "title": "Dessn",
+      "url": "https://www.lapa.ninja/post/dessn/",
+      "shot": "https://iad.microlink.io/mPycikIzrgmia6Oq-B8B4FtBDbBrV1_CPUYShmhRvS9b4cujuc5ZxCLmfVTtIbxlh1CZ2wIXqybAsMBY9vKx1Q.png",
+      "whatsGood": "Lapa Ninja掲載のデザイン系サービスサイトと推測されるため、ポートフォリオ・ショーケース向けの余白のリズムとタイポグラフィ階層を中心に観察すると収穫が多い可能性がある。配色はニュートラル〜モノクロ系のミニマル構成かどうか確認したい。",
+      "extract": "見出しフォントサイズスケール, セクション間の余白トークン, カードグリッドのgap値, テキストカラーの階層(primary/secondary/muted), ボーダー半径の統一値, CTAボタンのパディング比率",
+      "tags": [
+        "minimal",
+        "typography",
+        "editorial",
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-05",
+      "added": "2026-11-07",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "tim-van-damme-max-voltar-5806da",
+      "title": "Tim Van Damme (Max Voltar)",
+      "url": "https://www.lapa.ninja/post/tim-van-damme-max-voltar/",
+      "shot": "https://iad.microlink.io/0QDYNIaLL4Cq8jm162ISY1Sf38415ATyGExD3ZxjDLeIpOsvGh_H7sDfsrApod01bmmt9-02cMFNFBHf7eTriA.png",
+      "whatsGood": "著名プロダクトデザイナーのポートフォリオとして、タイポグラフィの階層設計と余白のリズム感に注目すると参考になりそう。ミニマルな個人サイトならではの配色の抑制具合も確認したい。",
+      "extract": "font-size scale, line-height rhythm, neutral color palette, generous whitespace token, subtle link hover state, single-column layout spacing",
+      "tags": [
+        "minimal",
+        "typography",
+        "portfolio",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-05",
+      "added": "2026-11-07",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "registered-commons-071d42",
       "title": "Registered Commons",
       "url": "https://minimal.gallery/registered-commons/",
