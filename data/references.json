@@ -2,6 +2,27 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "website-inspiration-petrillostudio-050c25",
+      "title": "Website Inspiration: Petrillo.studio",
+      "url": "https://onepagelove.com/petrillo-studio",
+      "shot": "https://iad.microlink.io/KtPjNMo_U5s_MIpn5ZjJbMHLhmHA7EUf3cySCcCW1UIR2lFDSOjzPbF25eb8vhs2a56qlzTDkm-KUIXycZBM9g.png",
+      "whatsGood": "アートディレクター個人サイトとしてブランドアイデンティティの表現方法に注目。ロングスクロール構成でのリズム感と、AI・インタラクションを絡めた動的な見せ方が参考になりそう。",
+      "extract": "scroll-driven section transitions, personal brand color palette, editorial type scale, interaction micro-animations, long-scroll rhythm spacing, identity-forward hero layout",
+      "tags": [
+        "editorial",
+        "motion",
+        "minimal",
+        "typography",
+        "dark",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-05",
+      "added": "2026-11-07",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "melike-turgut-0cfd6c",
       "title": "Melike Turgut",
       "url": "https://minimal.gallery/melike-turgut/",
