@@ -2,6 +2,115 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "scotch-5bf5aa",
+      "title": "Scotch",
+      "url": "https://www.lapa.ninja/post/scotch/",
+      "shot": "https://iad.microlink.io/J9cKbxH99i_QcaNYndxFvV82Jw_Mgec5m81iPnEnHAkfmXK62txG5xmqX217drsy44FXkEsK5iF523t-vu06yQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-10-11",
+      "added": "2026-11-08",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "atlas-motion-systems-59669c",
+      "title": "Atlas Motion Systems",
+      "url": "https://www.lapa.ninja/post/atlas-motion-systems/",
+      "shot": "https://iad.microlink.io/QhZsnv_DMfLjsr6Fa9vT5K6Bam9Q5VR2BmELptXoADHvveT_geDfMLb-rOWlrcDRu_GdtGWBPeZgqzlBYKKVwg.png",
+      "whatsGood": "「Motion Systems」という名称からアニメーションやインタラクションの設計思想が前面に出ている可能性が高く、トランジションのイージングやタイミング定義の参考になりそう。Lapa Ninja掲載のテック系サイトとして、ダークベースの重厚な配色と立体感のある奥行き表現も確認する価値がある。",
+      "extract": "--duration-base, --easing-smooth, --color-surface-dark, --shadow-elevation-high, --spacing-section-lg, --font-weight-display",
+      "tags": [
+        "dark",
+        "motion",
+        "tech",
+        "minimal"
+      ],
+      "status": "inbox",
+      "date": "2026-10-07",
+      "added": "2026-11-08",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "proof-d83668",
+      "title": "Proof",
+      "url": "https://www.lapa.ninja/post/proof-2/",
+      "shot": "https://iad.microlink.io/Ol63Yx0MOmdWn_oZGbumRK-m6zwnFgtPshorMEK7XYLZJZHBtlPVN0cN9si0LcNkFdZknU8SHUlivu-dX53jcw.png",
+      "whatsGood": "「Proof」というタイトルからB2B・SaaS系の信頼感を訴求するデザインが想定される。クリーンな配色と余白のリズム、データや実績を見せるセクションのレイアウト構成を中心に確認するとよい。",
+      "extract": "trust-badge-layout, section-spacing-scale, neutral-color-palette, cta-button-hierarchy, stat-display-typography, card-border-radius",
+      "tags": [
+        "minimal",
+        "saas",
+        "typography",
+        "light"
+      ],
+      "status": "inbox",
+      "date": "2026-10-06",
+      "added": "2026-11-08",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "white-desert-2df9dd",
+      "title": "White Desert",
+      "url": "https://www.lapa.ninja/post/white-desert/",
+      "shot": "https://iad.microlink.io/zzIR68ETOg5HsoOeHymcoLDIG04OitSEHVUaZpEZTAb1MYxKwrP2eVH3a-DnZ0KNZv1-O39ozA40-ysXOStEnA.png",
+      "whatsGood": "「White Desert」というタイトルから、広大な余白と抑制された配色（白・砂・グレー系）が際立つミニマルな構成が予想される。余白のリズムと、テキストの配置バランスを重点的に確認したい。",
+      "extract": "wide whitespace scale, muted neutral palette, sparse typographic hierarchy, low-contrast text-on-light, generous section padding, restrained accent color",
+      "tags": [
+        "minimal",
+        "editorial",
+        "neutral",
+        "whitespace"
+      ],
+      "status": "inbox",
+      "date": "2026-10-06",
+      "added": "2026-11-08",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "zero-0fb245",
+      "title": "Zero",
+      "url": "https://www.lapa.ninja/post/zero-3/",
+      "shot": "https://iad.microlink.io/7Tv7BYiKBzKEfWzsNgq3hSn4NFA8Qqs8Durz_pXT4TxbpAFos1WyItunkDjesacndiR0dL5l6Bvch7gRPC6f2g.png",
+      "whatsGood": "「Zero」というタイトルから、余白を大胆に使ったミニマルな構成や、限られた要素で視線を誘導するレイアウトの作り方を確認しておくとよい。配色もモノクロ〜低彩度系の可能性が高く、トーン設定の参考になりそう。",
+      "extract": "wide-margin layout token, monochrome color palette, large-scale hero typography, negative space rhythm, minimal border/divider style, restrained accent color",
+      "tags": [
+        "minimal",
+        "editorial",
+        "monochrome",
+        "typography"
+      ],
+      "status": "inbox",
+      "date": "2026-10-05",
+      "added": "2026-11-08",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "offloop-c3e411",
+      "title": "Offloop",
+      "url": "https://www.lapa.ninja/post/offloop/",
+      "shot": "https://iad.microlink.io/wVpNLj-pBc3SvuG4qvyuxXdXqr5CBWN_VtotDnv3pPteQ1nwXJ87awyL_ikXHbWyzvyTqvd5VudHxLyiI-uPQw.png",
+      "whatsGood": "Lapa Ninja掲載のプロダクト/エージェンシー系サイトと推測。ブランドカラーの使い方とヒーローセクションのレイアウトリズムを重点的に確認すると参考になりそう。",
+      "extract": "ヒーローセクションの余白スケール, ブランドアクセントカラートークン, 見出しフォントサイズ階層, セクション区切りのスペーシング, CTAボタンスタイル",
+      "tags": [
+        "minimal",
+        "branding",
+        "layout",
+        "typography"
+      ],
+      "status": "inbox",
+      "date": "2026-10-01",
+      "added": "2026-11-08",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "website-inspiration-petrillostudio-050c25",
       "title": "Website Inspiration: Petrillo.studio",
       "url": "https://onepagelove.com/petrillo-studio",
