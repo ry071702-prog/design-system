@@ -2,6 +2,124 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "onlines-7c7fac",
+      "title": "Onlines",
+      "url": "https://minimal.gallery/onlines/",
+      "shot": "https://iad.microlink.io/uPAWeglcNjM2ss9RoiJox2VddWP9FSGp6v7DBBjz6i05pnT68M80GMmcnianOLqgcENi8_YOENdeyderUVWO0Q.png",
+      "whatsGood": "ミニマルギャラリー掲載のエージェンシーサイトとして、余白の取り方とタイポグラフィの階層設計に注目すると参考になる可能性が高い。配色はモノクロまたは限定パレットで洗練されたリズムを持つ構成が予想される。",
+      "extract": "ネガティブスペース比率, 見出しフォントサイズスケール, セクション間マージン, カラーパレット(ニュートラル系), グリッドカラム幅, ボーダー細線トークン",
+      "tags": [
+        "minimal",
+        "agency",
+        "typography",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-08",
+      "added": "2026-11-09",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "lee-holmes-01d87b",
+      "title": "Lee Holmes",
+      "url": "https://www.lapa.ninja/post/lee-holmes/",
+      "shot": "https://iad.microlink.io/G429oQ8KAvdi9hxsyROV4eq-SjWCOCaS6rIu1BUq8I4SHpoBVE1bKiI3MDs9q3S27IIY03a1XzmallpSCWHwbw.png",
+      "whatsGood": "人物・ブランド系サイトとして、ポートフォリオや個人ブランディングにおける写真とタイポグラフィの組み合わせ方、余白の取り方に注目すると参考になりそう。配色のトーンや見出しフォントの選択がブランドの印象を左右している可能性が高い。",
+      "extract": "hero-section-layout, brand-color-palette, heading-font-scale, portrait-image-treatment, whitespace-rhythm, personal-brand-typography",
+      "tags": [
+        "personal",
+        "branding",
+        "typography",
+        "minimal",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-08",
+      "added": "2026-11-09",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "heypcb-d42663",
+      "title": "heypcb",
+      "url": "https://www.lapa.ninja/post/heypcb/",
+      "shot": "https://iad.microlink.io/0eXkCuP8mnh-sQP68G_xB2UQ-MWoxuSeOvJSDPDiAmW6RhTxMF8Gnkv7HGwWG1n1w0GBUTnJLdj8y64J41nSxA.png",
+      "whatsGood": "PCB・電子基板系サービスのランディングページと推測され、テック感を出しつつ信頼性を伝える配色（濃紺・グリーン系アクセントなど）とレイアウト構成が参考になりそう。余白のリズムや製品スペックを整理するグリッドの使い方に注目したい。",
+      "extract": "accent-color(circuit-green系), dark-bg-token, mono-font-for-specs, grid-spec-table-layout, cta-button-radius, section-divider-style",
+      "tags": [
+        "dark",
+        "tech",
+        "minimal",
+        "landing"
+      ],
+      "status": "inbox",
+      "date": "2026-11-08",
+      "added": "2026-11-09",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "pika-77634d",
+      "title": "Pika",
+      "url": "https://www.lapa.ninja/post/pika/",
+      "shot": "https://iad.microlink.io/34snkIHl28UoTPDePSC8IN4VTODBAXuWmVFU6JadKkg__z045_2hXM2wKSqqpGhSzf4PSQKy9ANbwRLK0lkL3Q.png",
+      "whatsGood": "AIツール系プロダクトに多いビビッドなアクセントカラーとダークベースの組み合わせが参考になる可能性が高い。ヒーローセクションのタイポグラフィスケールとグラデーション処理に注目すると良い。",
+      "extract": "dark background token, vivid accent gradient, large display font-size scale, hero section spacing rhythm, CTA button glow effect, card surface with subtle glass",
+      "tags": [
+        "dark",
+        "gradient",
+        "bold-type",
+        "ai-product",
+        "vibrant"
+      ],
+      "status": "inbox",
+      "date": "2026-11-08",
+      "added": "2026-11-09",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "linkletter-7a6ddc",
+      "title": "LinkLetter",
+      "url": "https://www.lapa.ninja/post/linkletter/",
+      "shot": "https://iad.microlink.io/7diPbliXmK_m0UabJOYzpYUggSvHHPbrah0V6zqVmNIAe5h7j3QzPcrUu6XZon1_xUcjXWZtJN_SWC578GxA9w.png",
+      "whatsGood": "ニュースレター系サービスのLPとして、購読CTAまわりのレイアウトや視認性の高いタイポグラフィ階層を観察すると参考になりそう。配色はシンプルなブランドカラー×ホワイトの組み合わせである可能性が高く、余白の取り方とリズム感に注目したい。",
+      "extract": "subscription CTA button style, hero typography scale, single-column content rhythm, brand accent color token, input field + button inline layout, section spacing scale",
+      "tags": [
+        "minimal",
+        "typography",
+        "editorial",
+        "light"
+      ],
+      "status": "inbox",
+      "date": "2026-11-08",
+      "added": "2026-11-09",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-oluwatobi-salawu-632168",
+      "title": "Website Inspiration: Oluwatobi Salawu",
+      "url": "https://onepagelove.com/oluwatobi-salawu",
+      "shot": "",
+      "whatsGood": "ソフトウェアエンジニアのCVサイトとして、スクロール連動のインタラクションとセクション間のリズム感に注目すると参考になりそう。GitHubやWeb Appへの導線設計など、テック系ポートフォリオのナビゲーション構造も確認する価値がある。",
+      "extract": "scroll-driven animation token, section spacing scale, CV layout grid, interactive link hover state, monospace/code typography pairing, CTA button style",
+      "tags": [
+        "interactive",
+        "portfolio",
+        "minimal",
+        "typography",
+        "long-scroll",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-08",
+      "added": "2026-11-09",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "scotch-5bf5aa",
       "title": "Scotch",
       "url": "https://www.lapa.ninja/post/scotch/",
