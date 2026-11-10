@@ -2,6 +2,123 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "spyker-cars-7bbc73",
+      "title": "Spyker Cars",
+      "url": "https://minimal.gallery/spyker-cars/",
+      "shot": "https://iad.microlink.io/xh_eyoWULnN7yETz4z-4T5drDRphsO8NZTYSZeKBc6x5TpoKBWd_YqHM9we1oT0GGUg-WwfTnJ0cTqZJoKahVA.png",
+      "whatsGood": "高級自動車ブランドらしい重厚感のある配色とタイポグラフィの組み合わせに注目。余白の取り方とグリッドレイアウトが洗練されたプレミアム感を演出している可能性が高い。",
+      "extract": "ダークベースのカラートークン, セリフ×サンセリフの混在タイポスケール, 広めのセクション余白, ヒーロー全幅レイアウト, ブランドアクセントカラー(ゴールド系想定), テキストオーバーレイグラデーション",
+      "tags": [
+        "dark",
+        "editorial",
+        "luxury",
+        "automotive",
+        "minimal"
+      ],
+      "status": "inbox",
+      "date": "2026-11-09",
+      "added": "2026-11-10",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "freckle-d3500e",
+      "title": "Freckle",
+      "url": "https://www.lapa.ninja/post/freckle/",
+      "shot": "https://iad.microlink.io/6fZi50mVDnY5sMnjyQhFa3BK2GhyuszGufJKKoQvPdKbo3cwWqcOI5QRNBHRjHJdjDfzpG2Uu3z5rk2Rs3wA0Q.png",
+      "whatsGood": "Lapaに掲載されるSaaSやプロダクト系サイトとして、ブランドカラーの使い方とヒーローセクションの余白設計が参考になる可能性が高い。フレッキーという名称からウォームトーンや親しみやすいタイポグラフィを採用している可能性もあるため、カラーパレットとフォントペアリングを重点的に確認したい。",
+      "extract": "ブランドアクセントカラートークン, ヒーローセクションの縦余白スケール, 見出しと本文のフォントサイズ比, CTAボタンの角丸・パディング設定, カードまたはフィーチャーブロックのグリッド間隔",
+      "tags": [
+        "saas",
+        "warm",
+        "minimal",
+        "typography"
+      ],
+      "status": "inbox",
+      "date": "2026-11-09",
+      "added": "2026-11-10",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "operate-7ba21f",
+      "title": "Operate",
+      "url": "https://www.lapa.ninja/post/operate-2/",
+      "shot": "https://iad.microlink.io/QcuWFy5LbsSSdWvgGOG2q65EAI48UFGl-dA9nVUjkMZCoh-pHzso7uJZsv1h7ZDgXev0OS9ov-zqHu0jSq47Kg.png",
+      "whatsGood": "SaaSやオペレーション系ツールに多い機能訴求型レイアウトの構成と、情報密度を保ちながら視線を誘導する余白設計が参考になりそう。配色はプロダクト感を出すためのアクセントカラーの使い方に注目したい。",
+      "extract": "accent-color token, section-padding scale, card-border-radius, functional-typography scale, CTA button hierarchy, grid column rhythm",
+      "tags": [
+        "saas",
+        "minimal",
+        "functional",
+        "layout"
+      ],
+      "status": "inbox",
+      "date": "2026-11-09",
+      "added": "2026-11-10",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-la-coignardière-f86d5f",
+      "title": "Website Inspiration: La Coignardière",
+      "url": "https://onepagelove.com/la-coignardiere",
+      "shot": "https://iad.microlink.io/B80ayhmBBUeFec7cqsv4t5XydKq4UFC3iWVLlcKAh0hquYd5XAsOxYhtFBOfuwT_ATSSfH9WHUTrjqK129tO3g.png",
+      "whatsGood": "ミニマルな音楽プレイヤーUIとオーディオ統合の組み合わせに注目。余白のリズムと再生コントロールの配置が洗練されている可能性が高い。",
+      "extract": "audio-player-control-layout, minimal-nav-spacing, monochrome-color-palette, typography-driven-hierarchy, media-progress-bar-token, subtle-hover-state",
+      "tags": [
+        "minimal",
+        "music",
+        "typography",
+        "dark",
+        "editorial",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-09",
+      "added": "2026-11-10",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "mathias-adolfsson-c6a369",
+      "title": "Mathias Adolfsson",
+      "url": "https://minimal.gallery/mathias-adolfsson/",
+      "shot": "https://iad.microlink.io/SVKsClSmXSOyOuIrNHqM2ql6DTLwXfQrcyCgv5A9MpPhzZBtzPqMtaFAan-Zbfm3RSSWpBQWSuI8S2e4tWp6vg.png",
+      "whatsGood": "ミニマルギャラリー掲載のイラストレーター系ポートフォリオとして、手描き感やユニークなタイポグラフィと余白の取り方が参考になる可能性が高い。レイアウトのグリッド崩しや非対称な配置など、個性的なリズム感に注目したい。",
+      "extract": "hand-drawn illustration integration, asymmetric grid layout, loose letter-spacing token, muted/earthy color palette, generous whitespace scale, quirky accent typeface",
+      "tags": [
+        "minimal",
+        "editorial",
+        "typography",
+        "personal",
+        "illustration",
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-07",
+      "added": "2026-11-10",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-tegra-c1f9d3",
+      "title": "Website Inspiration: Tegra",
+      "url": "https://onepagelove.com/tegra",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "brooklyn"
+      ],
+      "status": "inbox",
+      "date": "2026-11-07",
+      "added": "2026-11-10",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "onlines-7c7fac",
       "title": "Onlines",
       "url": "https://minimal.gallery/onlines/",
