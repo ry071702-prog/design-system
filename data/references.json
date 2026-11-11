@@ -2,6 +2,121 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "in-my-shoes-a5796b",
+      "title": "In My Shoes",
+      "url": "https://minimal.gallery/in-my-shoes/",
+      "shot": "https://iad.microlink.io/B3wXNlCldXqdVoyh0e_O5kiOz1yDJzxK5IL86eT0qagEzDDjEZ4B4QTWZx1cj1j3QLYiTAx08OyOGoMqY3sIjg.png",
+      "whatsGood": "ファッションECらしいミニマルな余白設計と商品を引き立てるタイポグラフィの扱い方に注目。余白のリズムとフォントウェイトのコントラストが購買体験を左右する要素として参考になる可能性が高い。",
+      "extract": "product-card padding scale, editorial font-size contrast, neutral background token, whitespace rhythm unit, hover state transition, typographic hierarchy scale",
+      "tags": [
+        "minimal",
+        "editorial",
+        "fashion",
+        "ecommerce",
+        "typography",
+        "e-commerce"
+      ],
+      "status": "inbox",
+      "date": "2026-11-10",
+      "added": "2026-11-11",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "two26-studio-55c40b",
+      "title": "Two26 Studio",
+      "url": "https://www.lapa.ninja/post/two26-studio/",
+      "shot": "https://iad.microlink.io/GAAn9249EuqV9BtwEjq4BFFCG6Hh3h0EV2ddo9zhUx1dp1cZCvNuJt6kQx7Y7oMBktKMy7dt6CATCij6fcXWjw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-10",
+      "added": "2026-11-11",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "the-digital-third-d22980",
+      "title": "The Digital Third",
+      "url": "https://www.lapa.ninja/post/the-digital-third/",
+      "shot": "https://iad.microlink.io/Z_bsAru3InKalMNucQ06RIvS7NsvmCccFXxdGEBRMh1clAYdjeuQhfVDeRxWjs3gHNbZlph_qIweKkwB-R6BUg.png",
+      "whatsGood": "「The Digital Third」というタイトルからデジタル×エディトリアル系の洗練されたタイポグラフィ表現が期待できる。見出しの字間・ウェイト対比と、テキストとビジュアルの余白バランスに注目すると参考になりそう。",
+      "extract": "editorial font-size scale, heading letter-spacing token, section vertical rhythm, text-image grid ratio, muted accent color, baseline grid unit",
+      "tags": [
+        "editorial",
+        "typography",
+        "minimal",
+        "grid"
+      ],
+      "status": "inbox",
+      "date": "2026-11-10",
+      "added": "2026-11-11",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-ilnaz-khasanshin-f6fd0f",
+      "title": "Website Inspiration: Ilnaz Khasanshin",
+      "url": "https://onepagelove.com/ilnaz-khasanshin",
+      "shot": "https://iad.microlink.io/lnsJ4KgCdWK4iMSJ8jExmKzGvxejI9xD-nJNSZ4OEvpH8FexhLzA5Nvc449k7uOvgdDMbMU3DnQgz4rAHocg9g.png",
+      "whatsGood": "インタラクティブデザイナーのポートフォリオとして、ドラッグ可能要素と無限スクロールの組み合わせによるUI体験の設計思想が参考になる。カートゥーン調のビジュアルとブランドアイデンティティの統合方法にも注目したい。",
+      "extract": "draggable-card component, infinite-scroll rhythm, cartoon-inspired illustration token, playful border-radius scale, interactive hover state, brand-color palette",
+      "tags": [
+        "interactive",
+        "playful",
+        "portfolio",
+        "motion",
+        "editorial",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-10",
+      "added": "2026-11-11",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "warm-fuzzy-5c092d",
+      "title": "Warm & Fuzzy",
+      "url": "https://www.lapa.ninja/post/warm-fuzzy/",
+      "shot": "https://iad.microlink.io/58QDRxleAnuiZ99B3r2VMWzMY7cq9f3D66yNhZLiJtU2T3qhFKhskTHjgoYOUAtNI_W0CuAwYSDq4p2KsvI9tg.png",
+      "whatsGood": "「Warm & Fuzzy」というタイトルから、アナログ感のある暖色系パレットや柔らかいテクスチャ表現が見どころと推測。フォント選びとイラスト・写真との組み合わせ方に注目すると参考になりそう。",
+      "extract": "warm color palette tokens, soft texture overlay, rounded corner radius scale, handcrafted-feel typography pairing, muted background tones, cozy spacing rhythm",
+      "tags": [
+        "warm",
+        "texture",
+        "illustration",
+        "minimal",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-09-29",
+      "added": "2026-11-11",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "trevor-noah-93d613",
+      "title": "Trevor Noah",
+      "url": "https://www.lapa.ninja/post/trevor-noah/",
+      "shot": "",
+      "whatsGood": "著名コメディアン・司会者のパーソナルサイトとして、ブランド人格を体現する配色とタイポグラフィの使い方が参考になる可能性が高い。ヒーローセクションの写真とテキストの重なり方やコントラスト設計を中心に確認したい。",
+      "extract": "hero-image-text-overlay, brand-accent-color-token, heading-font-size-scale, portrait-layout-grid, cta-button-style, section-spacing-rhythm",
+      "tags": [
+        "editorial",
+        "personal",
+        "bold-type",
+        "portrait",
+        "minimal"
+      ],
+      "status": "inbox",
+      "date": "2026-09-28",
+      "added": "2026-11-11",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "spyker-cars-7bbc73",
       "title": "Spyker Cars",
       "url": "https://minimal.gallery/spyker-cars/",
