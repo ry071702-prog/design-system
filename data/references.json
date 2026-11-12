@@ -2,6 +2,122 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "petrillostudio-8df0f4",
+      "title": "Petrillo.studio",
+      "url": "https://minimal.gallery/petrillo-studio/",
+      "shot": "https://iad.microlink.io/-EeMWDwa2GvVC2l9jEBxhNAkvMpIBu__6Uht75MSYHOWrTnSsl4mhaXo-IjBE82E-rjYGwF_GVvvxLXCUFif0g.png",
+      "whatsGood": "ミニマルギャラリー掲載のスタジオ系ポートフォリオとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の抑制具合とグリッドの崩し方に注目すると参考になりそう。",
+      "extract": "wide-margin layout token, typographic scale (display→body), muted neutral palette, single-accent color, sparse grid system, section rhythm spacing",
+      "tags": [
+        "minimal",
+        "typography",
+        "portfolio",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-11",
+      "added": "2026-11-12",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "postgeneric-2ffcf6",
+      "title": "PostGeneric",
+      "url": "https://www.lapa.ninja/post/postgeneric-2/",
+      "shot": "https://iad.microlink.io/8zX1NhDDD8I-9Yrzk4x3ZU9Gw827hIR1B4yxurL8FkNwCvc0W2fzgAPFT7e24oMDV4ehADTQFN1P1uM_5gjBvA.png",
+      "whatsGood": "「PostGeneric」という名称からポスト・汎用性を意識したタイポグラフィ主導のレイアウトが見どころと推測。見出しの字間・ウェイトのコントラストと、グリッドの余白リズムを重点的に確認したい。",
+      "extract": "font-size scale, letter-spacing token, font-weight contrast pair, grid column gap, section padding rhythm, neutral color palette",
+      "tags": [
+        "typography",
+        "editorial",
+        "minimal",
+        "grid"
+      ],
+      "status": "inbox",
+      "date": "2026-11-11",
+      "added": "2026-11-12",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-clips-c0d72a",
+      "title": "Website Inspiration: Clips",
+      "url": "https://onepagelove.com/clips",
+      "shot": "https://iad.microlink.io/QURrRzWBstVATQW9Nmh5b_ea8DXBxLgU_ppxW3JtTYnPGnaviktbRHu1DazIMG2_OI-1LeDPfULmBQNynmnfdw.png",
+      "whatsGood": "音楽・映像制作ツール系のランディングページと推測され、macOS/Windows対応ソフトのプロモーションとして洗練されたダークUI・製品スクリーンショットの見せ方が参考になりそう。ロングスクロール構成でのセクション間リズムとオーディオ連動のインタラクション演出に注目したい。",
+      "extract": "dark-surface-color-token, product-screenshot-shadow-depth, long-scroll-section-spacing, audio-waveform-accent-shape, cta-gradient-button, platform-badge-component",
+      "tags": [
+        "dark",
+        "motion",
+        "editorial",
+        "minimal",
+        "audio",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-11",
+      "added": "2026-11-12",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "harbor-24606f",
+      "title": "Harbor",
+      "url": "https://www.lapa.ninja/post/harbor/",
+      "shot": "https://iad.microlink.io/mv9hD2whVpqm4TUqdGOLQ9Jvb-oSl6jCOdIYTsYpA52wekUSJGdxmdMuQ5t5WH0XcocvDpW2wZftIlOOO9DxFw.png",
+      "whatsGood": "「Harbor」という名称とLapa Ninja掲載という文脈から、落ち着いたネイビー・グレー系の配色と余白の取り方に注目すると参考になりそう。ランディングページ系であればヒーローセクションのタイポグラフィ階層とボタンのスタイルを確認したい。",
+      "extract": "navy/slate カラートークン, ヒーローセクションの余白スケール, 見出しフォントサイズ比, プライマリボタンのborder-radius・shadow, セクション区切りの背景色切り替えパターン",
+      "tags": [
+        "dark",
+        "minimal",
+        "typography",
+        "landing"
+      ],
+      "status": "inbox",
+      "date": "2026-11-10",
+      "added": "2026-11-12",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "vercel-371e6a",
+      "title": "Vercel",
+      "url": "https://www.lapa.ninja/post/vercel-3/",
+      "shot": "https://iad.microlink.io/aktWasRoyn1QgIbbfQV1qiLzg2-G0frljT5pOJrUZFzRR7doJf31mn-h8AZzFPG-AypK9Eep6QN9kZSSAdwamg.png",
+      "whatsGood": "VercelはダークベースのUIに鮮明なアクセントカラーとクリーンなサンセリフ体を組み合わせることで知られるため、コントラスト比の取り方とタイポグラフィのスケール設計を重点的に確認したい。余白のリズムとグリッドの一貫性も参考になる可能性が高い。",
+      "extract": "dark-surface-token, high-contrast-accent-color, type-scale-sans, section-spacing-rhythm, subtle-border-divider, monospace-code-style",
+      "tags": [
+        "dark",
+        "minimal",
+        "typography",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-09-27",
+      "added": "2026-11-12",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "beauty-in-stem-1b8509",
+      "title": "Beauty In Stem",
+      "url": "https://www.lapa.ninja/post/beauty-in-stem/",
+      "shot": "",
+      "whatsGood": "ビューティ×STEMという対比的なコンセプトから、洗練された配色（おそらくクリーンな白ベースにアクセントカラー）とエレガントなタイポグラフィの組み合わせを確認したい。余白の取り方とセクション間のリズム感も参考になる可能性が高い。",
+      "extract": "アクセントカラートークン, 見出しフォントサイズスケール, セクション余白(padding-block), カードまたはグリッドレイアウト, ボタンスタイル(アウトライン or フィル)",
+      "tags": [
+        "minimal",
+        "editorial",
+        "typography",
+        "light"
+      ],
+      "status": "inbox",
+      "date": "2026-09-24",
+      "added": "2026-11-12",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "in-my-shoes-a5796b",
       "title": "In My Shoes",
       "url": "https://minimal.gallery/in-my-shoes/",
