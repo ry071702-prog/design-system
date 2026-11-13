@@ -2,6 +2,121 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "nothin-bd815f",
+      "title": "Nothin’",
+      "url": "https://minimal.gallery/nothin/",
+      "shot": "https://iad.microlink.io/hRmnTsPnC3snOWTSt1TemNkDTCzxE7PNfLDaRAgCx3Un1UP7JTwJ9ydivvL4hyoidvclkD4EuXIim1GVKZjxcA.png",
+      "whatsGood": "ミニマルギャラリー掲載のエージェンシー・ブランディングサイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の絞り込み方とグリッドの使い方を重点的に確認したい。",
+      "extract": "モノクロームまたは限定カラーパレット, 大きなディスプレイ書体のfont-size/line-height設定, セクション間の余白スケール, グリッドのカラム比率, ホバー時のテキストアニメーション, ロゴ周辺のネガティブスペース設計",
+      "tags": [
+        "minimal",
+        "typography",
+        "branding",
+        "editorial",
+        "monochrome",
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-12",
+      "added": "2026-11-13",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "serve-robotics-9af5b9",
+      "title": "Serve Robotics",
+      "url": "https://www.lapa.ninja/post/serve-robotics/",
+      "shot": "https://iad.microlink.io/QHTCtMxAtp-wm13WJpr-2-utDytoggVHun81cEZIg8CkJCxmpSpkvYXUwr_R0bVAQEf49SU3szGmikyWQScOSg.png",
+      "whatsGood": "ロボティクス系スタートアップのサイトとして、テクノロジー感を演出する配色（ダーク背景＋アクセントカラー）とヒーローセクションのレイアウト構成が参考になる可能性が高い。余白のリズムとタイポグラフィの力強さも確認したい観点。",
+      "extract": "dark-bg token, accent-color (neon or brand hue), hero-grid layout, large-display font scale, section-spacing rhythm, CTA button style",
+      "tags": [
+        "dark",
+        "tech",
+        "startup",
+        "bold",
+        "minimal"
+      ],
+      "status": "inbox",
+      "date": "2026-11-12",
+      "added": "2026-11-13",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-justin-schüler-537314",
+      "title": "Website Inspiration: Justin Schüler",
+      "url": "https://onepagelove.com/justin-schuler",
+      "shot": "https://iad.microlink.io/g5wJpWOQ_B2-gFJm-KfxOoywWDj0n1_p-Bf7Cj21cmqt2lrvdUES-pqmEVoc4UZjuedjfcVEa2mVYJ9r4nRzfw.png",
+      "whatsGood": "クリエイティブスタジオ系のブランドアイデンティティページとして、タイポグラフィの大胆なスケール感とロングスクロール時のリズム設計が参考になりそう。AIやプロダクトデザインを扱うファウンダー個人サイトとして、余白の取り方と情報の段階的な開示パターンに注目したい。",
+      "extract": "fluid-typography-scale, section-spacing-rhythm, hero-large-wordmark, scroll-triggered-reveal, monochrome-or-restrained-palette, founder-bio-layout",
+      "tags": [
+        "editorial",
+        "minimal",
+        "typography",
+        "motion",
+        "personal",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-12",
+      "added": "2026-11-13",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "sol-3a65c9",
+      "title": "Sol",
+      "url": "https://www.lapa.ninja/post/sol/",
+      "shot": "https://iad.microlink.io/6mQTKvlKhVz0m1d2cCAT5dt_nbi8m-ZNqqqh8-u2vPHj0SkEmZl098iXytypgKaZUUKVtytcSySvPee84MJuuQ.png",
+      "whatsGood": "「Sol（太陽）」という名称から、暖色系のカラーパレットや光を意識したグラデーション・グロウ表現が見どころと推測される。余白の取り方とタイポグラフィのウェイト対比にも注目したい。",
+      "extract": "warm gradient palette, glow / radial highlight, high-contrast type scale, generous whitespace rhythm, accent color token (amber or gold), soft shadow elevation",
+      "tags": [
+        "warm",
+        "gradient",
+        "minimal",
+        "editorial",
+        "light"
+      ],
+      "status": "inbox",
+      "date": "2026-11-11",
+      "added": "2026-11-13",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "ploy-61092b",
+      "title": "Ploy",
+      "url": "https://www.lapa.ninja/post/ploy/",
+      "shot": "",
+      "whatsGood": "Lapa Ninja掲載のプロダクト/SaaS系サイトと推測され、ヒーローセクションの余白設計とタイポグラフィの階層感を確認する価値がある。配色のコントラスト比やCTAボタンの視覚的重みも参考になりそう。",
+      "extract": "hero-spacing-scale, cta-button-radius, heading-font-weight, color-primary-contrast, section-padding-rhythm, text-hierarchy-scale",
+      "tags": [
+        "saas",
+        "minimal",
+        "typography",
+        "landing"
+      ],
+      "status": "inbox",
+      "date": "2026-09-24",
+      "added": "2026-11-13",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "spacexai-c95d63",
+      "title": "SpaceXAI",
+      "url": "https://www.lapa.ninja/post/spacexai/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-09-22",
+      "added": "2026-11-13",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "petrillostudio-8df0f4",
       "title": "Petrillo.studio",
       "url": "https://minimal.gallery/petrillo-studio/",
