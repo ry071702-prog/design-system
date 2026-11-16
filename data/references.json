@@ -2,6 +2,123 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "ilnaz-khasanshin-262b09",
+      "title": "Ilnaz Khasanshin",
+      "url": "https://minimal.gallery/ilnaz-khasanshin/",
+      "shot": "https://iad.microlink.io/_KKFfWHbTtgZhVT9577DLfz_KICeH_iBCXUhk-paXNBg3i2-BvDJsADArf5ThmZVvU1rfrIF_XRt7PxuX1Tbdw.png",
+      "whatsGood": "ミニマルギャラリー掲載のポートフォリオ系個人サイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の抑制具合とグリッドの崩し方に注目すると参考になる観点が多いはず。",
+      "extract": "ベースとなるホワイト/オフホワイト背景色トークン, 見出し用セリフまたはモノスペースフォントスタック, 大きめのレタースペーシング値, セクション間の広めなvertical-rhythm値, ミニマルなボーダー/区切り線スタイル, ホバー時のシンプルなアンダーラインアニメーション",
+      "tags": [
+        "minimal",
+        "typography",
+        "portfolio",
+        "whitespace"
+      ],
+      "status": "inbox",
+      "date": "2026-11-15",
+      "added": "2026-11-16",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "maximilian-berndt-6fda5a",
+      "title": "Maximilian Berndt",
+      "url": "https://minimal.gallery/maximilian-berndt-photography/",
+      "shot": "https://iad.microlink.io/0qNBxLoOJHOeX6YkKcBWXHTytVBw5qaofQbYSKQj2RS7Q5sumtcn7w68C13D8nTQ1l2IpFodu6NwcDzI-PsG8w.png",
+      "whatsGood": "写真家のポートフォリオとしてミニマルギャラリー掲載作品のため、写真を引き立てる余白のとり方とタイポグラフィの抑制具合が参考になりそう。グリッドレイアウトと画像比率の扱いにも注目したい。",
+      "extract": "large-whitespace-section-padding, neutral-type-scale, image-aspect-ratio-tokens, muted-text-color, minimal-nav-spacing, serif-or-grotesque-heading",
+      "tags": [
+        "minimal",
+        "photography",
+        "editorial",
+        "typography",
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-14",
+      "added": "2026-11-16",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "zeyra-glow-a0c1d6",
+      "title": "Zeyra Glow",
+      "url": "https://minimal.gallery/zeyra-glow/",
+      "shot": "https://iad.microlink.io/7ZyDDtFC0zAKOxYi_qmKSZg8CSxr6Gdi8rKp2CjO-8zTXfKAVtliOHBgwwl2MYC6xCNVJxxHtImBtt6lbSYY5A.png",
+      "whatsGood": "「Glow」という名称からスキンケア・美容系ECと推測され、光沢感や柔らかいグラデーション配色の使い方が参考になりそう。余白の取り方とタイポグラフィの繊細さにも注目したい。",
+      "extract": "soft-gradient-background, warm-glow-color-palette, generous-whitespace-scale, elegant-serif-heading, subtle-shadow-card, pastel-accent-token",
+      "tags": [
+        "minimal",
+        "ecommerce",
+        "warm",
+        "editorial",
+        "soft",
+        "e-commerce"
+      ],
+      "status": "inbox",
+      "date": "2026-11-13",
+      "added": "2026-11-16",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "trajectory-21d445",
+      "title": "Trajectory",
+      "url": "https://www.lapa.ninja/post/trajectory/",
+      "shot": "https://iad.microlink.io/ryrCruTOGL1peIlw2lESscmVuXZ6bDHV6pEk0YqStaRWLLVU3IBg2ZqylNu4vc6Xmpp0cnINru3fnRNLANNJ3g.png",
+      "whatsGood": "「Trajectory（軌跡・軌道）」というタイトルから、動きや方向性を視覚的に表現したモーションやラインワークが見どころと推測される。アニメーションのイージングやパスベースのビジュアルに注目すると参考になりやすい。",
+      "extract": "motion-path animation, directional line stroke, kinetic typography, gradient trail color, progress indicator style, easing curve token",
+      "tags": [
+        "motion",
+        "minimal",
+        "editorial",
+        "dark"
+      ],
+      "status": "inbox",
+      "date": "2026-09-14",
+      "added": "2026-11-16",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "componine-25573d",
+      "title": "Componine",
+      "url": "https://www.lapa.ninja/post/componine/",
+      "shot": "https://iad.microlink.io/HyR4JVX5Jn19U4K81uBPryAWLamZDdPytsNo5SiNkbNlj0zFEWioS59glZGZD7dDYaoUx8PODCg6xG9IllWqKQ.png",
+      "whatsGood": "「Componine」という名称からコンポーネントライブラリ系のサイトと推測され、UIパーツの整理された見せ方やグリッドレイアウトに注目すると参考になりそう。配色やタイポグラフィのスケール感など、システマチックなデザイントークンの使い方を確認したい。",
+      "extract": "component-grid-layout, type-scale-system, neutral-color-palette, card-border-radius, spacing-rhythm, subtle-shadow-elevation",
+      "tags": [
+        "minimal",
+        "system",
+        "component",
+        "clean"
+      ],
+      "status": "inbox",
+      "date": "2026-09-13",
+      "added": "2026-11-16",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "the-mainstays-6326e1",
+      "title": "The Mainstays",
+      "url": "https://www.lapa.ninja/post/the-mainstays/",
+      "shot": "",
+      "whatsGood": "「Mainstays」という名称からスタンダードで落ち着いたブランドトーンが想定されるため、ベースカラーの選定と余白のリズム感を重点的に確認したい。タイポグラフィのウェイト使い分けによる情報階層の作り方も参考になる可能性が高い。",
+      "extract": "ニュートラルベースのカラーパレット, セリフ×サンセリフの組み合わせフォントペア, セクション間の余白スケール, カードまたはグリッドレイアウトのガター設定, ボタンのボーダー半径トークン, テキストカラーの階層(primary/secondary/muted)",
+      "tags": [
+        "minimal",
+        "editorial",
+        "typography",
+        "neutral"
+      ],
+      "status": "inbox",
+      "date": "2026-09-13",
+      "added": "2026-11-16",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "website-inspiration-wowww-studio-1b73ae",
       "title": "Website Inspiration: Wowww studio",
       "url": "https://onepagelove.com/wowww-studio",
