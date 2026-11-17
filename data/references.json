@@ -438,7 +438,8 @@
       "date": "2026-09-24",
       "added": "2026-11-12",
       "source": "Lapa Ninja",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "in-my-shoes-a5796b",
@@ -459,7 +460,8 @@
       "date": "2026-11-10",
       "added": "2026-11-11",
       "source": "minimal.gallery",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "two26-studio-55c40b",
@@ -473,7 +475,8 @@
       "date": "2026-11-10",
       "added": "2026-11-11",
       "source": "Lapa Ninja",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "the-digital-third-d22980",
@@ -492,7 +495,8 @@
       "date": "2026-11-10",
       "added": "2026-11-11",
       "source": "Lapa Ninja",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "website-inspiration-ilnaz-khasanshin-f6fd0f",
@@ -513,7 +517,8 @@
       "date": "2026-11-10",
       "added": "2026-11-11",
       "source": "One Page Love",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "warm-fuzzy-5c092d",
@@ -573,7 +578,8 @@
       "date": "2026-11-09",
       "added": "2026-11-10",
       "source": "minimal.gallery",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "freckle-d3500e",
@@ -592,7 +598,8 @@
       "date": "2026-11-09",
       "added": "2026-11-10",
       "source": "Lapa Ninja",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "operate-7ba21f",
@@ -611,7 +618,8 @@
       "date": "2026-11-09",
       "added": "2026-11-10",
       "source": "Lapa Ninja",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "website-inspiration-la-coignardière-f86d5f",
@@ -632,7 +640,8 @@
       "date": "2026-11-09",
       "added": "2026-11-10",
       "source": "One Page Love",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "mathias-adolfsson-c6a369",
@@ -653,7 +662,8 @@
       "date": "2026-11-07",
       "added": "2026-11-10",
       "source": "minimal.gallery",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "website-inspiration-tegra-c1f9d3",
@@ -670,7 +680,8 @@
       "date": "2026-11-07",
       "added": "2026-11-10",
       "source": "One Page Love",
-      "auto": true
+      "auto": true,
+      "proposed": true
     },
     {
       "id": "onlines-7c7fac",
