@@ -2,6 +2,120 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "jaytel-8b7b23",
+      "title": "Jaytel",
+      "url": "https://minimal.gallery/jaytel/",
+      "shot": "https://iad.microlink.io/XAbVRT1T92diqfzEG6mH7hR2c3zZ7JdiGZnFRQvilz80FGt__G5v_ukJgMD59fx3P_B9KlQNIfyTu8tMhZtx6g.png",
+      "whatsGood": "ミニマルギャラリー掲載のポートフォリオ系サイトとして、余白の取り方とタイポグラフィのスケール感に注目すると参考になりそう。個人ポートフォリオならではのパーソナルなカラーアクセントの使い方も確認する価値がある。",
+      "extract": "ベースとなる余白スケール(spacing tokens), 見出しフォントサイズ比率(type-scale), アクセントカラー1〜2色(color-accent), 本文行間(line-height), セクション区切りのリズム(section-gap), リンクホバーの微細なトランジション(transition-subtle)",
+      "tags": [
+        "minimal",
+        "portfolio",
+        "typography",
+        "personal"
+      ],
+      "status": "inbox",
+      "date": "2026-11-17",
+      "added": "2026-11-18",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "mobbin-c85a04",
+      "title": "Mobbin",
+      "url": "https://www.lapa.ninja/post/mobbin-2/",
+      "shot": "https://iad.microlink.io/SwRBmAPmsDg01oANAqwLWIkdKx2jHBAAcUj_Kk087okz1VaaPM5BTfgLJfGvuCJXFYlOz4d9ztEvlmaJeg7HzQ.png",
+      "whatsGood": "モバイルUIパターンのギャラリーサービスとして、カード型グリッドレイアウトや検索・フィルタUIの整理術が参考になりそう。ブランドカラーの使い方とタイポグラフィの階層設計も確認する価値がある。",
+      "extract": "card-grid-layout, filter-chip-component, search-bar-style, color-accent-token, type-scale-hierarchy, thumbnail-hover-state",
+      "tags": [
+        "minimal",
+        "grid",
+        "ui-gallery",
+        "clean",
+        "product"
+      ],
+      "status": "inbox",
+      "date": "2026-11-17",
+      "added": "2026-11-18",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "the-romans-d9894d",
+      "title": "The Romans",
+      "url": "https://www.lapa.ninja/post/the-romans/",
+      "shot": "https://iad.microlink.io/S_fepbvqF6j_PMUDjGW6--k8bxpnptd6dk6RKaRV5umniawScs38v9ZsYRQ58mybvkheQbaUdPaMOMrYcd_SnQ.png",
+      "whatsGood": "歴史・文化系ブランドと推測されるため、セリフ体や古典的タイポグラフィの扱い方と、落ち着いた配色（テラコッタ・ゴールド・オフホワイト系）の組み合わせ方を確認するとよい。余白の取り方やグリッドの重厚感もエディトリアル寄りの参考になりそう。",
+      "extract": "serif font pairing, muted earth tone palette, generous section padding, classic grid layout, subtle texture overlay, refined heading scale",
+      "tags": [
+        "editorial",
+        "typography",
+        "minimal",
+        "dark",
+        "classic"
+      ],
+      "status": "inbox",
+      "date": "2026-11-17",
+      "added": "2026-11-18",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "eduard-bodak-820577",
+      "title": "Eduard Bodak",
+      "url": "https://www.lapa.ninja/post/eduard-bodak/",
+      "shot": "https://iad.microlink.io/j5mMOe17KB3zPosjGTHlSwCQIqy1bZ4xTeHUUlTS3vhAlOpJVV6Wp3XIn_V6jNY7BTBJbam5nAhvcnkZPC69SQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-17",
+      "added": "2026-11-18",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-hoy-a2ff17",
+      "title": "Website Inspiration: Hoy",
+      "url": "https://onepagelove.com/hoy",
+      "shot": "https://iad.microlink.io/hqGH71vSfObjPuueI5TssJOz6qM8ISq5LupaINBxxwdHj0f0e22LvJLnllpkpD2wG7irneZOqy30IQ81NHg0Xw.png",
+      "whatsGood": "クラウドストレージ・コラボレーション系アプリのランディングページとして、iOS/macOS向けプロダクトらしいクリーンなUI表現と、ロングスクロールを活かした機能訴求のリズム構成が参考になりそう。余白の取り方とセクション間のテンポに注目したい。",
+      "extract": "section-spacing-scale, feature-highlight-layout, app-screenshot-mockup-frame, cta-button-radius, neutral-to-accent-color-ramp, scroll-reveal-timing",
+      "tags": [
+        "minimal",
+        "product",
+        "longscroll",
+        "ios",
+        "clean",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-17",
+      "added": "2026-11-18",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "date-of-birth-57e6a3",
+      "title": "Date of Birth",
+      "url": "https://minimal.gallery/date-of-birth/",
+      "shot": "https://iad.microlink.io/6AkAyrkOpvuIF0uDQBlPFg7miI2_F5E_NerSVB1bftQkTquk_fsqquKgHIWzRI7QFmceOpeeQr08JD_y9PWv3w.png",
+      "whatsGood": "ミニマルギャラリー掲載のブランディング事例として、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の抑制具合とフォントウェイトのコントラストに注目したい。",
+      "extract": "ニュートラルベースの配色トークン, 大きな見出しフォントサイズスケール, 広めのセクション余白(padding-block), 細いボーダーやディバイダースタイル, モノクロ寄りのテキストカラー階層",
+      "tags": [
+        "minimal",
+        "branding",
+        "typography",
+        "editorial",
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-16",
+      "added": "2026-11-18",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
       "id": "ilnaz-khasanshin-262b09",
       "title": "Ilnaz Khasanshin",
       "url": "https://minimal.gallery/ilnaz-khasanshin/",
