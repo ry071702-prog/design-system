@@ -2,6 +2,122 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "demande-spéciale-62d257",
+      "title": "Demande Spéciale",
+      "url": "https://minimal.gallery/demande-speciale/",
+      "shot": "https://iad.microlink.io/Ye2d3w4H1TMeQIxsjNSMrBpUIxA3SiysN0YyxJEoLPIvFmO9ihHz0M5khIu49RG49_Sd0G_eUEKvfZ7xW-dGiw.png",
+      "whatsGood": "ミニマルギャラリー掲載のエージェンシーサイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。フランス語タイトルからエディトリアルな雰囲気のレイアウトリズムに注目すると良い。",
+      "extract": "ネガティブスペース比率, 見出しフォントサイズスケール, ベースラインリズム, モノクロームカラーパレット, セクション区切りの余白トークン, テキストコントラスト比",
+      "tags": [
+        "minimal",
+        "editorial",
+        "typography",
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-18",
+      "added": "2026-11-19",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "micaela-dl-df6376",
+      "title": "Micaela DL",
+      "url": "https://www.lapa.ninja/post/micaela-dl/",
+      "shot": "https://iad.microlink.io/1z2MlnuLE6ifvGqq4FaqzC1gxDkx0UKU6cGEL_jUynuiWQfkv_-eK0WQ7TYA1Vbrx3hiCUCvfO8n0Qmk6deCcg.png",
+      "whatsGood": "ポートフォリオ系と推測されるため、タイポグラフィの階層設計と余白のリズム感を重点的に確認するとよい。個人ブランドサイトならではの配色の一貫性やパーソナリティの出し方も参考になる可能性がある。",
+      "extract": "heading-font-scale, letter-spacing-display, section-padding-rhythm, brand-accent-color, portfolio-grid-gap, name-logotype-style",
+      "tags": [
+        "portfolio",
+        "typography",
+        "minimal",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-18",
+      "added": "2026-11-19",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "royden-so-e642cb",
+      "title": "Royden So",
+      "url": "https://www.lapa.ninja/post/royden-so/",
+      "shot": "https://iad.microlink.io/xrihxzBm5zbfkgUQDezOq1qxDzvZJTrz6IbKO4mVdjOVrrcSp1Mb2fwMPeYpaQXFjMV-qHm5vLYtbRp8pCeRjw.png",
+      "whatsGood": "ポートフォリオ系として、タイポグラフィの階層設計と余白のリズム感に注目すると参考になりそう。名前をブランドとして見せるロゴタイプ的な扱いや、グリッドの使い方も確認する価値がある。",
+      "extract": "ポートフォリオグリッドレイアウト, ヒーローセクションの余白トークン, 見出しフォントサイズスケール, テキストカラーコントラスト比, ホバーインタラクションパターン, セクション区切りのスペーシング",
+      "tags": [
+        "portfolio",
+        "typography",
+        "minimal",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-18",
+      "added": "2026-11-19",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "datavendor-4f4595",
+      "title": "DataVendor",
+      "url": "https://www.lapa.ninja/post/datavendor/",
+      "shot": "https://iad.microlink.io/YJEmX1-ISGpPObLn8Em3ldp_hArwjKOpJZGSCeAhEm5Hgc5xuzqSkjigvP0GHKc4zhvrUBEO94W0mRAQdoxTAQ.png",
+      "whatsGood": "データ系SaaSに多いダッシュボード風レイアウトや情報密度の高いグリッド構成が参考になる可能性がある。配色はネイビー・グレー系のプロフェッショナルトーンか、アクセントカラーの使い方に注目したい。",
+      "extract": "data-table border-radius, badge/status chip color tokens, neutral gray scale, accent highlight color, card shadow elevation, monospace font for numbers",
+      "tags": [
+        "saas",
+        "data",
+        "minimal",
+        "dark"
+      ],
+      "status": "inbox",
+      "date": "2026-11-18",
+      "added": "2026-11-19",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "chi-quach-7f4e0e",
+      "title": "Chi Quach",
+      "url": "https://www.lapa.ninja/post/chi-quach/",
+      "shot": "https://iad.microlink.io/z1UC9gQ1cB6o7giDP0QfK6kTAwDumVzcBE-p8GFnw6G9ViO35-w5eH9_PH9LcLG3CMPshaai6PEcAcEtggEIFg.png",
+      "whatsGood": "ポートフォリオ系サイトとして、タイポグラフィの階層設計と余白のリズム感に注目すると参考になりそう。個人ブランディングらしい配色のまとまりも確認しておきたい。",
+      "extract": "heading-font-scale, portfolio-grid-gap, personal-accent-color, section-vertical-spacing, name-display-typeface, subtle-hover-transition",
+      "tags": [
+        "portfolio",
+        "minimal",
+        "typography",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-18",
+      "added": "2026-11-19",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-fonting-f5e36c",
+      "title": "Website Inspiration: Fonting",
+      "url": "https://onepagelove.com/fonting",
+      "shot": "",
+      "whatsGood": "フォント販売・グリフ表示に特化したUIのため、タイポグラフィの見せ方（フォントプレビューの余白設定やスケール階層）が参考になる可能性が高い。ロングスクロール構成でのセクションリズムとサーチ機能のUIパターンも確認する価値がある。",
+      "extract": "font-preview-scale, search-input-style, section-vertical-rhythm, glyph-grid-layout, tool-cta-button, library-card-component",
+      "tags": [
+        "typography",
+        "minimal",
+        "editorial",
+        "tool",
+        "inspiration",
+        "cloud storage"
+      ],
+      "status": "inbox",
+      "date": "2026-11-18",
+      "added": "2026-11-19",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "jaytel-8b7b23",
       "title": "Jaytel",
       "url": "https://minimal.gallery/jaytel/",
