@@ -2,6 +2,126 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "kevin-hipke-c8c74d",
+      "title": "Kevin Hipke",
+      "url": "https://minimal.gallery/kevin-hipke/",
+      "shot": "https://iad.microlink.io/Zg27YWyhy5osOkCs3eutsp7iAXIzkGVbUkKOdp4BIGcsqMmtviP0nOGrL2lgqwYE2PlFFWybBnPnaySnxfJKAA.png",
+      "whatsGood": "ミニマルギャラリー掲載のポートフォリオサイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色の抑制具合とグリッドの組み方を中心に確認したい。",
+      "extract": "ベースとなるニュートラルカラーパレット, 大きめの見出しフォントサイズスケール, 広めのセクション間マージン, シンプルなリンクホバースタイル, モノクロ寄りのアクセントカラー",
+      "tags": [
+        "minimal",
+        "portfolio",
+        "typography",
+        "whitespace"
+      ],
+      "status": "inbox",
+      "date": "2026-11-19",
+      "added": "2026-11-20",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "openinghours-studio-f636c6",
+      "title": "OPENINGHOURS Studio",
+      "url": "https://minimal.gallery/openinghours-studio/",
+      "shot": "https://iad.microlink.io/PfOGV0nNNB7cBfx1z-4PXqlLRnx2lyfh-U2EgWSk3lwu7nhUylvSOBg0OR18qms5WKxlzuzt5BpwvHdbYTvPfA.png",
+      "whatsGood": "ミニマルギャラリー掲載のブランディングエージェンシーサイトとして、余白の取り方とタイポグラフィの階層設計が洗練されている可能性が高い。配色のシンプルさとロゴ・見出しのサイズコントラストに注目したい。",
+      "extract": "ネガティブスペース比率, 見出しフォントサイズスケール, モノクロームカラーパレット, セクション区切りの余白トークン, グリッドカラム幅定義, ボディ／キャプションのフォントウェイト対比",
+      "tags": [
+        "minimal",
+        "typography",
+        "editorial",
+        "branding",
+        "monochrome",
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-19",
+      "added": "2026-11-20",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "exedev-946d26",
+      "title": "exe.dev",
+      "url": "https://www.lapa.ninja/post/exe-dev/",
+      "shot": "https://iad.microlink.io/VeGJtmefDiURdf8RBeFl3GHvEpwR7WCRrCjS2F3odfJICDQ8wwuAjEF-KP6Ts3BBEmYF9bBdHBNf3BLn5Xa-Yw.png",
+      "whatsGood": "開発者向けポートフォリオ系サイトと推測され、コードやターミナルを想起させるモノクロ・タイポグラフィ主体の配色とリズムが参考になりそう。余白の取り方とフォント選定（等幅 vs サンセリフの対比）に注目したい。",
+      "extract": "monospace font pairing, dark background token, muted accent color, tight letter-spacing utility, minimal card border, code-block surface color",
+      "tags": [
+        "dark",
+        "minimal",
+        "typography",
+        "developer",
+        "monospace"
+      ],
+      "status": "inbox",
+      "date": "2026-11-19",
+      "added": "2026-11-20",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "surya-aditya-18ab9e",
+      "title": "Surya Aditya",
+      "url": "https://www.lapa.ninja/post/surya-aditya/",
+      "shot": "https://iad.microlink.io/J9kRJUsYvpJYc06sTBgwcH9hAzbu4ZCZmb0wLjOFDt_LBoWgDjEyPo93b8zbxihAR3EacsNvuiOo-f7bjbM7iA.png",
+      "whatsGood": "ポートフォリオ系と推測されるため、タイポグラフィの階層設計と余白のリズム感を中心に確認するとよい。個人ブランディングならではの配色セレクションやレイアウトの個性も参考になる可能性がある。",
+      "extract": "hero-font-size-scale, personal-accent-color, section-spacing-rhythm, name-logotype-treatment, card-hover-state, minimal-nav-style",
+      "tags": [
+        "portfolio",
+        "typography",
+        "minimal",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-11-19",
+      "added": "2026-11-20",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-geoform-8449b7",
+      "title": "Website Inspiration: GEOFORM®",
+      "url": "https://onepagelove.com/geoform",
+      "shot": "https://iad.microlink.io/eL6ZMMHiEBzqsUsOUjBrpHxdc7eeuPq5MU-IgaibDhqwZF3KJp-fB3o_Xa3sedXNxkzStuH7AiSknH1LNZdXpA.png",
+      "whatsGood": "クリエイティブスタジオ×ハードウェア/ソフトウェアの複合ポートフォリオとして、ブランドカラーの一貫性とロングスクロール時のセクション切り替えリズムに注目する価値がある。幾何学的なフォームを示す名称から、グリッドベースのレイアウトや図形モチーフの使い方も確認したい。",
+      "extract": "geometric-grid-layout, section-divider-rhythm, brand-accent-color-token, scroll-triggered-reveal, hero-typescale, product-showcase-spacing",
+      "tags": [
+        "editorial",
+        "minimal",
+        "motion",
+        "grid",
+        "portfolio",
+        "inspiration"
+      ],
+      "status": "inbox",
+      "date": "2026-11-19",
+      "added": "2026-11-20",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "signal-a-studio-715cf8",
+      "title": "Signal-A Studio",
+      "url": "https://www.lapa.ninja/post/signal-a-studio/",
+      "shot": "",
+      "whatsGood": "スタジオ系ポートフォリオとして、ブランドカラーの使い方と余白のリズム感に注目すると参考になりそう。タイポグラフィの階層設計も確認する価値がある。",
+      "extract": "brand-accent-color, heading-font-scale, section-spacing-rhythm, grid-column-layout, cta-button-style, hero-text-sizing",
+      "tags": [
+        "studio",
+        "portfolio",
+        "minimal",
+        "typography",
+        "editorial"
+      ],
+      "status": "inbox",
+      "date": "2026-09-10",
+      "added": "2026-11-20",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "demande-spéciale-62d257",
       "title": "Demande Spéciale",
       "url": "https://minimal.gallery/demande-speciale/",
