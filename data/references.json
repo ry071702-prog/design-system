@@ -2,6 +2,99 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "teri-sanders-813102",
+      "title": "Teri Sanders",
+      "url": "https://minimal.gallery/teri-sanders/",
+      "shot": "https://iad.microlink.io/z8pTgaHKcYDDj__7H1S9TkaefjauKzTZLrSqsjEVnIkJx1y_vTKL9TQukL8aF90rWKtOjPc5ZeA3xXuA74pAbg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "personal"
+      ],
+      "status": "inbox",
+      "date": "2026-11-25",
+      "added": "2026-11-26",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "dontmatter-27f86d",
+      "title": "DontMatter",
+      "url": "https://minimal.gallery/dontmatter/",
+      "shot": "https://iad.microlink.io/SJfiDIwECvEenMRlQeo4MM_i2YzPjIZaSNGtlki4thX7HwBdIObhATJLU0pj52Yqjn8riqptDI69DJDqtMCGTg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-25",
+      "added": "2026-11-26",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "ardia-e8465b",
+      "title": "Ardia",
+      "url": "https://www.lapa.ninja/post/ardia/",
+      "shot": "https://iad.microlink.io/ciY0QAwtfdYtO-psejKFJW2aq8rONRjy2zgmZ8jTiA7j4WJtULrUdbTmvgGR6JyWMl_tptqazmvL12LERjb6PQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-25",
+      "added": "2026-11-26",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "pda-d4bf0a",
+      "title": "PDA",
+      "url": "https://www.lapa.ninja/post/pda/",
+      "shot": "https://iad.microlink.io/XxoJzdESDmi8Wi-0ZVjj19RK3Ty_kdqc28lpapdRZu2FUJN3LK5knN--fX2oGi8iyJnArjGQKXq3ikYu1mEVMg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-25",
+      "added": "2026-11-26",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-solea-10643d",
+      "title": "Website Inspiration: Solea",
+      "url": "https://onepagelove.com/solea",
+      "shot": "https://iad.microlink.io/VU6hrey9U7bcH_zu__rMlqWwsbAG_8U82rasWtOBpZ28dbJoP1tlsvlsq9MuCDgKXJQyKS_CNa0Q29NUjU1JVQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "audio visualization"
+      ],
+      "status": "inbox",
+      "date": "2026-11-25",
+      "added": "2026-11-26",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "the-flatiron-building-aa1a7e",
+      "title": "The Flatiron Building",
+      "url": "https://minimal.gallery/the-flatiron-building/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "architecture & interior design"
+      ],
+      "status": "inbox",
+      "date": "2026-11-22",
+      "added": "2026-11-26",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
       "id": "zachary-allott-704f1f",
       "title": "Zachary Allott",
       "url": "https://minimal.gallery/zachary-allott/",
