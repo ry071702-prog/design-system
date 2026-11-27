@@ -2,6 +2,97 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "marek-ševčík-08761f",
+      "title": "Marek Ševčík",
+      "url": "https://minimal.gallery/marek-sevcik/",
+      "shot": "https://iad.microlink.io/zW4UO45UNJjAbU49feo_1edhPug296byuL6aUpiIkSlQZJYNCtrg2Z6vUoJdbyJNMlsvbbs6HV0vs-bW-yBy2Q.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-26",
+      "added": "2026-11-27",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "anekdote-studio-638402",
+      "title": "Anekdote Studio",
+      "url": "https://minimal.gallery/anekdote-studio/",
+      "shot": "https://iad.microlink.io/9jTjiO6DEZaqtCaFAG7XuFge8RQexcxIQ0hUsLbkAM6oAeb1GME1GRT7LwJ-8iDmt0ZEnVNwK6gkFyJbFOCc6A.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-26",
+      "added": "2026-11-27",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "sutéra-ebf7ad",
+      "title": "Sutéra",
+      "url": "https://www.lapa.ninja/post/sut-ra/",
+      "shot": "https://iad.microlink.io/_yBU1bvU65AjKKCC-opdG_N1U6t3gVSkvOZLzs1yAiqfkoR1nqyECd7oRzKyePYVfsrQ5j5CiVZtVNzrayUsjQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-26",
+      "added": "2026-11-27",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "enclose-d1bc47",
+      "title": "Enclose",
+      "url": "https://www.lapa.ninja/post/enclose/",
+      "shot": "https://iad.microlink.io/37VDyq1u7jtMOBXU0XkpJXQFLSPG3rUntBQwvDlIboMWlaEUx3QUcMnwsMT1GFDGKlccyojbouNrmwVF4sJWhw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-26",
+      "added": "2026-11-27",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-muesli-cd4c0a",
+      "title": "Website Inspiration: Muesli",
+      "url": "https://onepagelove.com/muesli",
+      "shot": "https://iad.microlink.io/o9gneZFMupIjtmD5TeEgZ3q2gyL320X6_-JbL7giNgEsi4JPA1fb2G1GZBSoiVtHawzaUrypO3VjFOviUhNc0Q.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "artificial intelligence (ai)"
+      ],
+      "status": "inbox",
+      "date": "2026-11-26",
+      "added": "2026-11-27",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "daddy-yankee-f4af55",
+      "title": "Daddy Yankee",
+      "url": "https://www.lapa.ninja/post/daddy-yankee/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-21",
+      "added": "2026-11-27",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "teri-sanders-813102",
       "title": "Teri Sanders",
       "url": "https://minimal.gallery/teri-sanders/",
