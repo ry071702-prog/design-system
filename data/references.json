@@ -2,6 +2,185 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "halaska-studio-07539f",
+      "title": "Halaska Studio",
+      "url": "https://minimal.gallery/halaska-studio/",
+      "shot": "https://iad.microlink.io/SORunDos0odA5eFhqCqSKal8QmbcWVGKSnRV8ldIBW6mBNA-nuXSN64k5bGfVrcmIlP6gG1xzmNOHnfPwkgufw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-28",
+      "added": "2026-11-29",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "netcraft-solutions-3ac14f",
+      "title": "Netcraft Solutions",
+      "url": "https://minimal.gallery/netcraft-solutions/",
+      "shot": "https://iad.microlink.io/UGihiIpl8JytVG83Rfn9h8n6d6LmtQbiEaljBRj1i9VDc_rpp6z-KNB3hSpR2Ru3EjcFo7KblvYzb_ytkt5PfA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "consulting"
+      ],
+      "status": "inbox",
+      "date": "2026-11-28",
+      "added": "2026-11-29",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "bedouins-daughter-04b55e",
+      "title": "Bedouin's Daughter",
+      "url": "https://www.lapa.ninja/post/bedouins-daughter/",
+      "shot": "https://iad.microlink.io/wq-W6bPeTBjLJaJZAsnpmNevTTUF6BcV2IhwBTIPBPP3w9cgnrSRKlGZhuDqRgAXdbfTu0NMKbLLSFe-zdSNLg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-25",
+      "added": "2026-11-29",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "voidzero-52a55d",
+      "title": "VoidZero",
+      "url": "https://www.lapa.ninja/post/voidzero/",
+      "shot": "https://iad.microlink.io/PeMJ4PwkbVsh-gBl5N35BMv4moGaO9MSukc212ahXIFdALHP9xbZHvBvygRYneCwnZHG2wLRtEcqekdC8keEMQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-25",
+      "added": "2026-11-29",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "cleo-bc420f",
+      "title": "Cleo",
+      "url": "https://www.lapa.ninja/post/cleo-makes-money-better/",
+      "shot": "https://iad.microlink.io/WEhKZZu41izKQK-MhGJMWmk7PYj4xBMuJUEpyGPmdv9Wu_29ZrZDd2nrR_hWTtBkuFB_jr60vird5QtPjxSUTg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-24",
+      "added": "2026-11-29",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "nudge-62e7f4",
+      "title": "Nudge",
+      "url": "https://www.lapa.ninja/post/nudge/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-24",
+      "added": "2026-11-29",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "slowrat-810933",
+      "title": "SLOWRAT",
+      "url": "https://minimal.gallery/slowrat/",
+      "shot": "https://iad.microlink.io/XDA8uHk0vqN75gmLgxB6m6_YIXDHzOjAAbQaQT0_17cUiOk8HlT5Ue9G2XO8W2M_6kvfs1zaxASIRjop2pTxUg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-27",
+      "added": "2026-11-28",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "dada-2026-1ba119",
+      "title": "DADA 2026",
+      "url": "https://minimal.gallery/dada-2026/",
+      "shot": "https://iad.microlink.io/EChEpNdUY3UAzMX1tVYlE-ETsugBseFoLKH-Zc2Kw7FC_Yxmiwqw91qy83TpvAO3Ce6gX6U8TfWtCLD8dGr6YQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "festival & conference"
+      ],
+      "status": "inbox",
+      "date": "2026-11-27",
+      "added": "2026-11-28",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-manna-0604eb",
+      "title": "Website Inspiration: Manna",
+      "url": "https://onepagelove.com/manna",
+      "shot": "https://iad.microlink.io/ElphZb2Eb2-PnczE_k8i6D5xEg3M9IPkAb7-aqST7_I9SOZps4aIemnUkqi1XOlTywD06okzQQgYuB5U_Zku5w.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "accessibility"
+      ],
+      "status": "inbox",
+      "date": "2026-11-27",
+      "added": "2026-11-28",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "sharplink-0a3543",
+      "title": "Sharplink",
+      "url": "https://www.lapa.ninja/post/sharplink/",
+      "shot": "https://iad.microlink.io/9gEYg0BxnQAqugJlNYjcdEeNSiIRja0AYdQwJOhBrquAz4T4OhiJj1s78SL8ztM9sDea2de6i7zgLuUYzWneFQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-26",
+      "added": "2026-11-28",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "magnet-lover-22da17",
+      "title": "Magnet Lover",
+      "url": "https://www.lapa.ninja/post/magnet-lover/",
+      "shot": "https://iad.microlink.io/C-Mg9Co-tATKRHMTk0t_xnpeuG835cg6pZgeAilOtZPZpfZPcI__F1MQAqs8AYgwYOSItadbJvk4Sjpax9WErA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-25",
+      "added": "2026-11-28",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "infinite-machine-f1a38f",
+      "title": "Infinite Machine",
+      "url": "https://www.lapa.ninja/post/infinite-machine/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-25",
+      "added": "2026-11-28",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "marek-ševčík-08761f",
       "title": "Marek Ševčík",
       "url": "https://minimal.gallery/marek-sevcik/",
