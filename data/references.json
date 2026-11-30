@@ -2,6 +2,94 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "sidejob-74f8d1",
+      "title": "Sidejob",
+      "url": "https://minimal.gallery/sidejob/",
+      "shot": "https://iad.microlink.io/vufJfp3Ooh50Po6763r6pM0n51QsOp9K_c3J6GKz7oAQc4AbVP4cHVAm2C1cKw1ri_CPL-gu-4A92p2nmaM3mQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "one page"
+      ],
+      "status": "inbox",
+      "date": "2026-11-29",
+      "added": "2026-11-30",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "marcin-borowski-815497",
+      "title": "Marcin Borowski",
+      "url": "https://minimal.gallery/marcin-borowski/",
+      "shot": "https://iad.microlink.io/vsXJQPTVxkuWv7IEgGJZ2M4EBd6nzCc-NRq81_91zpFFVbtzZEQOlf5BVecGJ60digmHcHC9zE9rqEKeGs2vQw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-11-29",
+      "added": "2026-11-30",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "stripe-4691a1",
+      "title": "Stripe",
+      "url": "https://www.lapa.ninja/post/stripe-1/",
+      "shot": "https://iad.microlink.io/ONONjeBlpyrue7m4kiF3V-MP4iwJ2xmMj2bdmAQk0Eqs_pXQTMtaYAupvmKF5li86pPuiCcFUUsclvxMThOo7A.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-24",
+      "added": "2026-11-30",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "matic-7bb02b",
+      "title": "Matic",
+      "url": "https://www.lapa.ninja/post/matic/",
+      "shot": "https://iad.microlink.io/50ptvVHsDewzfEQuLEvIMF3dSroeQ1yOyiwAuKDNx2TOZKiXulDQRxLm6eOJW5hW3GFEeQ6kAY5cNieXXXa9nA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-24",
+      "added": "2026-11-30",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "readily-131f47",
+      "title": "Readily",
+      "url": "https://www.lapa.ninja/post/readily/",
+      "shot": "https://iad.microlink.io/aZF1pgvHKLkcSMxLG5D260nrsTb1e86Lmi5xJgGCvOuNcJMcgkir_iw37_aDwU8qp6v5e01JSxrSA7pTYclo0Q.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-23",
+      "added": "2026-11-30",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "restate-e4b96c",
+      "title": "Restate",
+      "url": "https://www.lapa.ninja/post/restate/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-23",
+      "added": "2026-11-30",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "halaska-studio-07539f",
       "title": "Halaska Studio",
       "url": "https://minimal.gallery/halaska-studio/",
