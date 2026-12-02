@@ -2,6 +2,101 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "gianluca-boccia-6faf67",
+      "title": "Gianluca Boccia",
+      "url": "https://minimal.gallery/gianluca-boccia/",
+      "shot": "https://iad.microlink.io/YIaPada1pRDVFfPNkMH9-Ffyrp4t0V4Epb2pEvTeIUjfRKf44HwRIp5mP5GurXCvqCiokWNXY9i8T_VVdgSabA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "julie-shannon-1a8aa9",
+      "title": "Julie Shannon",
+      "url": "https://minimal.gallery/julie-shannon/",
+      "shot": "https://iad.microlink.io/bUUmpWMSuX0O_w82knuJl_fc0kQag3UpT5qTST4KAzJoY3hAJ2Gu-TbnItf-9aNXlmxQaZzbF-DOKCub6F8eRw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "personal"
+      ],
+      "status": "inbox",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-daniel-in-8682ba",
+      "title": "Website Inspiration: Daniel In",
+      "url": "https://onepagelove.com/daniel-in",
+      "shot": "https://iad.microlink.io/5pMHtp3GhILiR5j0bub8QuEDtChHDYes2tGpi7iKYmtyxQBoq-Y0MZ8kg3Siw5Hsq0rMcTvzZ3KsDoHm3-eXZg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "animations"
+      ],
+      "status": "inbox",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "lord-b00e44",
+      "title": "LORD",
+      "url": "https://minimal.gallery/lord/",
+      "shot": "https://iad.microlink.io/r1nZ5He3Fi2-IVuD4PAWSaMbaEdsu8PeHsEGgghYAdTgrLKK1YY__pSwTHMtnfdYbmwrlbd_vLu0uoZJlCahSA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-11-30",
+      "added": "2026-12-02",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "the-black-dial-f848fa",
+      "title": "The Black Dial",
+      "url": "https://minimal.gallery/the-black-dial/",
+      "shot": "https://iad.microlink.io/ie4yvTeiUMArYucJ6Wp6p_f4Bzd7EluURR9TNug2L0fzwReIuEUpeKvzli4Z9poa7LiaCxyemB-sehy2fhZWyw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "personal"
+      ],
+      "status": "inbox",
+      "date": "2026-11-30",
+      "added": "2026-12-02",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "antonio-calvino-801b55",
+      "title": "Antonio Calvino",
+      "url": "https://www.lapa.ninja/post/antonio-calvino/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-30",
+      "added": "2026-12-02",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "sidejob-74f8d1",
       "title": "Sidejob",
       "url": "https://minimal.gallery/sidejob/",
