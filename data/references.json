@@ -2,6 +2,97 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "ardor-6891f9",
+      "title": "Ardor",
+      "url": "https://minimal.gallery/ardor/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "ai"
+      ],
+      "status": "inbox",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "marionaagency-f697d7",
+      "title": "MarionaAgency",
+      "url": "https://minimal.gallery/marionaagency/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "steel-6fb561",
+      "title": "Steel",
+      "url": "https://www.lapa.ninja/post/steel/",
+      "shot": "https://iad.microlink.io/VLy9onmVfmN4qwuWVAlOpBxwQgXlVUvbL1IOEZsbYZMwOaKzb_LUxjzeIMS0UImo4lxu0SFxyHv5RmTSi6KsDQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "handsome-frank-dc8166",
+      "title": "Handsome Frank",
+      "url": "https://www.lapa.ninja/post/handsome-frank/",
+      "shot": "https://iad.microlink.io/DM2DTHyAlTk2rb7BAgS74R0vj9dPM8t4uw30p0Hw9SXilH4jpRN1zrrWsDuSyFg1oSq3NC_ftyf1pXJxcbC5WQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-once-again-cb426e",
+      "title": "Website Inspiration: Once Again",
+      "url": "https://onepagelove.com/once-again",
+      "shot": "https://iad.microlink.io/AZtOvRjJTDWIQHB4hStCEE8CbR7iyjpo5bAa2enWxsd2amatH6_kWyasEHlb_N5XkFyv0XhB3ul40H07R33oeQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "australia"
+      ],
+      "status": "inbox",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "adrien-quéchon-843a45",
+      "title": "Adrien Quéchon",
+      "url": "https://www.lapa.ninja/post/adrien-qu-chon/",
+      "shot": "https://iad.microlink.io/n0i_P-KNMwR-AvYYs0D9kSNi_pm1lZmRI0zZSgYnyXCvlNtXxnYC1tpdjyTtuEJ4u2WtcuEk4tD1SJR2FdaATQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-11-30",
+      "added": "2026-12-03",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "gianluca-boccia-6faf67",
       "title": "Gianluca Boccia",
       "url": "https://minimal.gallery/gianluca-boccia/",
