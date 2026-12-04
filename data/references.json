@@ -2,6 +2,97 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "shapes-by-hydro-2ef8e9",
+      "title": "Shapes by Hydro",
+      "url": "https://minimal.gallery/shapes-by-hydro/",
+      "shot": "https://iad.microlink.io/lcH3Icuwvf-m3a8fmYjDm8yR6HaZbABAlfJUF-vbi9BOnig1XRIj5PjgjXmNHrlf9bmK7V2JenTP_g_h4HfjLg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "art"
+      ],
+      "status": "inbox",
+      "date": "2026-12-03",
+      "added": "2026-12-04",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "opera-neon-5e3974",
+      "title": "Opera Neon",
+      "url": "https://minimal.gallery/opera-neon/",
+      "shot": "https://iad.microlink.io/KBx8kI_LZjH65I-5PbpY27Xl8KN5RfB9zCuwmVCfdw1avvFridcvBBFL2mcZ9nlIsQrchmbAjdNG7YtJP_IP6Q.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "software"
+      ],
+      "status": "inbox",
+      "date": "2026-12-03",
+      "added": "2026-12-04",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "strawberry-browser-b651ea",
+      "title": "Strawberry Browser",
+      "url": "https://www.lapa.ninja/post/strawberry-browser/",
+      "shot": "https://iad.microlink.io/_8FlWu-0CczWsWNtc_saL3fhg8MhI0rKRRkUayfw4uGIexE2VSQsIkTfVZWAmov1aw7A9A_-xfW-4r25yWh8nQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-03",
+      "added": "2026-12-04",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "fal-f25b32",
+      "title": "fal",
+      "url": "https://www.lapa.ninja/post/fal-2/",
+      "shot": "https://iad.microlink.io/wAtK4-9ASTHsXFXt5cse7cgXeXx9v_YzlADLsL_eC-pLqGLXG_9QpKqormuAc45McNlehJzfCMkEfH5Sn325fw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-03",
+      "added": "2026-12-04",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "carnilove-home-98ad07",
+      "title": "Carnilove | Home",
+      "url": "https://www.lapa.ninja/post/carnilove-home/",
+      "shot": "https://iad.microlink.io/BmWeNDHlcw6G3K9FkWO2HCv0ZMzat8GJIpQ2uHVx1O3uVPUzDpx96Fu1TL9qYhw1Zh1RBmkVQs-7hqmh1-nE3w.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-03",
+      "added": "2026-12-04",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-northeast-tomato-af5fb8",
+      "title": "Website Inspiration: Northeast Tomato",
+      "url": "https://onepagelove.com/northeast-tomato",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "agriculture"
+      ],
+      "status": "inbox",
+      "date": "2026-12-03",
+      "added": "2026-12-04",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "ardor-6891f9",
       "title": "Ardor",
       "url": "https://minimal.gallery/ardor/",
