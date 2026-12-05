@@ -2,6 +2,100 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "oblik-studio-388449",
+      "title": "Oblik Studio",
+      "url": "https://minimal.gallery/oblik-studio/",
+      "shot": "https://iad.microlink.io/TOgCnwI9abb729UH-0Kw-JaSvoX4-n8fxOYJWoxhGwyt6OomRWIsduUBwfbUdMc1UKZbyDYVYaI77zvFzCMlPQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "chambres-damis-2e9690",
+      "title": "Chambres d’Amis",
+      "url": "https://minimal.gallery/chambres-damis/",
+      "shot": "https://iad.microlink.io/B3KlSKQedtazOasVeJ25AaaBorBqCpBQVx5gM9e-2s_j6ab059O2b50J-d5n8Lj2hd1AUbb27-QpPq9BjA4QNw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "food & drink"
+      ],
+      "status": "inbox",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "dust-d7c207",
+      "title": "Dust",
+      "url": "https://www.lapa.ninja/post/dust/",
+      "shot": "https://iad.microlink.io/BKmWbP02fIEjiNW-ObRj8yo7Rm2DoNIayzcb6oNJlFDNh--zPfoL4GXQnVLaZ3nfkq8doHDD0IlpkWsWUQiYNA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "kite-f172a8",
+      "title": "Kite",
+      "url": "https://www.lapa.ninja/post/kite/",
+      "shot": "https://iad.microlink.io/M231j71BzM2UO2W6jeM4oXuQSM4YnhhMjrAuYzcQw9zNWqz1SQAV8FhvUYByPtXg7jHKES3xkhFrR77fsESNzw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-gaspard-courrier-15682e",
+      "title": "Website Inspiration: Gaspard Courrier",
+      "url": "https://onepagelove.com/gaspard-courrier",
+      "shot": "https://iad.microlink.io/Ab9dDhng-ZCDKAriMyDx9AZ9MD-9q1u9ePvlnxLsQySyxvoe-3DvQFCB9J5ep_gDfJqkvg6pCdflB5sea-ApVg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "animations"
+      ],
+      "status": "inbox",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-pre-stealth-4c798f",
+      "title": "Website Inspiration: Pre-stealth",
+      "url": "https://onepagelove.com/pre-stealth",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "artificial intelligence (ai)"
+      ],
+      "status": "inbox",
+      "date": "2026-11-30",
+      "added": "2026-12-05",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "shapes-by-hydro-2ef8e9",
       "title": "Shapes by Hydro",
       "url": "https://minimal.gallery/shapes-by-hydro/",
