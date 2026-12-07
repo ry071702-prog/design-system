@@ -2,6 +2,83 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "aitor-murillo-56ac16",
+      "title": "Aitor Murillo",
+      "url": "https://minimal.gallery/aitor-murillo/",
+      "shot": "https://iad.microlink.io/YIkVU4pGf5M2b97TOzBnkyXaCK6dcy-OrTxLIRZ8FNAS_sH2N8iMuNBAq07B0mmpaGVmDSoLaoIBIH8f16NXTQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-05",
+      "added": "2026-12-06",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "ffforum-eb8b8d",
+      "title": "ffforum",
+      "url": "https://minimal.gallery/ffforum/",
+      "shot": "https://iad.microlink.io/Xn-D99AmLhdZPzktpYiXMDmggRb1z_GUw-K3v1aXqRd9iGL79nEH9fBqGT49UWr7OLTeIMfBM2BfMXQa57ecIg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-05",
+      "added": "2026-12-06",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-afterglow-53fa0c",
+      "title": "Website Inspiration: Afterglow",
+      "url": "https://onepagelove.com/afterglow",
+      "shot": "https://iad.microlink.io/dAIopH2FTk45SA61Zh5ynqZZ9s8lgVGjpMf8VEA_K4AZeVuCN9sdO2z06W0Lccki48GTqfZkW8G9P-qv8SFO8w.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "abstract"
+      ],
+      "status": "inbox",
+      "date": "2026-12-05",
+      "added": "2026-12-06",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "lescogumelos-1f2395",
+      "title": "lesCogumelos",
+      "url": "https://www.lapa.ninja/post/lescogumelos/",
+      "shot": "https://iad.microlink.io/d8QKekEttwN-v-wj9pzr97_yCge9iGWrYeBoc0CU7Pxzr8f83v7lbTpD11LnoKXIuU4Tx6vDKjCDTS5uinKN0Q.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-23",
+      "added": "2026-12-06",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "weast-coast-games-e31b01",
+      "title": "Weast Coast Games",
+      "url": "https://www.lapa.ninja/post/weast-coast-games-weast-coast-studio/",
+      "shot": "https://iad.microlink.io/DGClEeEeVnqINOzp76J0U-xnql7icHa_b07lCfoBLvvfDl7ibiyYyP43OySMxqmUHO6-eT5q02nNEWzcUQv6DQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-08-20",
+      "added": "2026-12-06",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "oblik-studio-388449",
       "title": "Oblik Studio",
       "url": "https://minimal.gallery/oblik-studio/",
