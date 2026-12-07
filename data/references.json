@@ -2,6 +2,38 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "manna-e5ea10",
+      "title": "Manna",
+      "url": "https://minimal.gallery/manna-design/",
+      "shot": "https://iad.microlink.io/UrOThXZLkC_EwbRPKwZXJA5m9skcPtx3fiZhQfaA8f5dGo4R6W_272GQ7DhE8KC1IHbrMZOCZ46uYNRSZEdCCg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "one page"
+      ],
+      "status": "inbox",
+      "date": "2026-12-06",
+      "added": "2026-12-07",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "leslie-world-589343",
+      "title": "Leslie World",
+      "url": "https://minimal.gallery/leslie-world/",
+      "shot": "https://iad.microlink.io/uzyqKDcb2JNAaPHn5AnnW_R4psl1k-BSYcPo7ezYkuOuQiEAdqz-XBQmSxlZ9rWs_2GdsABNGGXcvANy3v84iQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "personal"
+      ],
+      "status": "inbox",
+      "date": "2026-12-06",
+      "added": "2026-12-07",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
       "id": "aitor-murillo-56ac16",
       "title": "Aitor Murillo",
       "url": "https://minimal.gallery/aitor-murillo/",
