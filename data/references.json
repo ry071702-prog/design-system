@@ -2,6 +2,100 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "burbia-5ba6b4",
+      "title": "Burbia",
+      "url": "https://minimal.gallery/burbia/",
+      "shot": "https://iad.microlink.io/RkY2alag9k_ZC2hWbTw3-vGP0aHRKZvIieSZQOVw9Q6b5ykaPm6WP_xL6OibHaxSsCo9WNtaXC2rFWrRV6OfNw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-09",
+      "added": "2026-12-09",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-rebar-181965",
+      "title": "Website Inspiration: REBAR",
+      "url": "https://onepagelove.com/rebar",
+      "shot": "https://iad.microlink.io/3sbQbaVSWhPIEYBlbM-JMK-vVPIModjhMDM39OD2GGEfcYJ_KsrE-mxfQypIGaifJXZio6KwALVTnVszYTyzZg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "business"
+      ],
+      "status": "inbox",
+      "date": "2026-12-09",
+      "added": "2026-12-09",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "lovably-eaacba",
+      "title": "Lovably",
+      "url": "https://minimal.gallery/lovably/",
+      "shot": "https://iad.microlink.io/trrxbhrkOpFlNm6sWkxxOntufmpKRD5keeXgWjA7y1nnXa-2XHVVVfI9T_17td-enyJgVOwpflen2FTUbaAWLw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "nex-playground-a007e2",
+      "title": "Nex Playground",
+      "url": "https://www.lapa.ninja/post/nex-playground/",
+      "shot": "https://iad.microlink.io/N066qUgXJJ3xrMF43OcGroPcLZUnJwi5GjbhdS3I_BACstTI-lsGlgUhp5D3ULW27-0QecGxVmrMgPS1tZAExQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "mimosa-bc2d32",
+      "title": "mimosa",
+      "url": "https://www.lapa.ninja/post/mimosa/",
+      "shot": "https://iad.microlink.io/fL3LlY6SRVxjHSRzl4pJ3kADkE-vGtvtKtpwlK10o_92MIqxbrO2vPY0Vo06ThwjNtE9HsGP-G4ZvXCWlJNm0g.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-port-research-344a69",
+      "title": "Website Inspiration: Port Research",
+      "url": "https://onepagelove.com/port-research",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "b2b"
+      ],
+      "status": "inbox",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "manna-e5ea10",
       "title": "Manna",
       "url": "https://minimal.gallery/manna-design/",
