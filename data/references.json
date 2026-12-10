@@ -2,6 +2,97 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "niall-hodson-66ac5e",
+      "title": "Niall Hodson",
+      "url": "https://minimal.gallery/niall-hodson/",
+      "shot": "https://iad.microlink.io/bpt9vcwfX3mXNAoNdRbE6DWFcp8R0vOmchtvg0cmVvFPlq12UH1M8Q9ikvQV2P72Q1Hc4im8MHbcSlcJ_eG4Rw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-10",
+      "added": "2026-12-10",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "gaspard-courrier-fbb48d",
+      "title": "Gaspard Courrier",
+      "url": "https://minimal.gallery/gaspard-courrier/",
+      "shot": "https://iad.microlink.io/XA8fJXaSu7dEvIafgvUQHcsXV8hvNZs8p_tsNv4twxnvDrCJyxZOLcq6ewTAMtz7vpYKkc_glA_u-E5uaIgVXQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-10",
+      "added": "2026-12-10",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "shortscut-d33960",
+      "title": "Shortscut",
+      "url": "https://www.lapa.ninja/post/shortscut/",
+      "shot": "https://iad.microlink.io/Ozt9530K99wqds5jDyYYyRT8uTyWXwnah9GUfavVI91tLWloa1YkjYoyBNb2HfydL8od_fcWLdSS-e23uYC0JQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-07",
+      "added": "2026-12-10",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "infinite-garden-73d6e4",
+      "title": "Infinite Garden",
+      "url": "https://www.lapa.ninja/post/infinite-garden/",
+      "shot": "https://iad.microlink.io/Ckqpv67Y57SNkISrcvLyr5y01nhBiz12_0HhCCS7bvqf18NqNPfq1dvHoTQE9yzfwNKjUtlXu3HRLNpqM1Y9Lg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-07",
+      "added": "2026-12-10",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "bessinski-f2e85e",
+      "title": "BESSINSKI",
+      "url": "https://www.lapa.ninja/post/bessinski/",
+      "shot": "https://iad.microlink.io/tulaJuOn1lMDPMRMvZrR9wPh4NV9qJ1zJwbvBRgMfOvCafn_GK40BAhsdAiK_M00LFla0OPSreghpX5p8Cq3qA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-07",
+      "added": "2026-12-10",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-notreal-dfd299",
+      "title": "Website Inspiration: “NOTREAL”",
+      "url": "https://onepagelove.com/notreal",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "ai agents"
+      ],
+      "status": "inbox",
+      "date": "2026-12-07",
+      "added": "2026-12-10",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "burbia-5ba6b4",
       "title": "Burbia",
       "url": "https://minimal.gallery/burbia/",
