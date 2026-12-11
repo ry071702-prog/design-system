@@ -2,6 +2,51 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "fabian-tjoe-a-on-acfde8",
+      "title": "Fabian Tjoe-A-On",
+      "url": "https://www.lapa.ninja/post/fabian-tjoe-a-on/",
+      "shot": "https://iad.microlink.io/CbpxtbHGX0uc4zLIpVVQWPA7zwkcNpVec7f1eyaNTGFIXVAXfnUNaRgjnvBJaVE4Up7sety1KUtlaFTnqEohsw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-10",
+      "added": "2026-12-11",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "patrick-tischendorf-a40462",
+      "title": "Patrick Tischendorf",
+      "url": "https://www.lapa.ninja/post/patrick-tischendorf/",
+      "shot": "https://iad.microlink.io/WOqQZzK1_DhLrkqsaAi9mJZZKhpIESU35e-sCLeymLHjhDsGj9orkuONkK8Bu6RB8WP-F5jipPGyPFKjL-csyQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-10",
+      "added": "2026-12-11",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-kyrylo-orlov-485c24",
+      "title": "Website Inspiration: Kyrylo Orlov",
+      "url": "https://onepagelove.com/kyrylo-orlov",
+      "shot": "https://iad.microlink.io/wYLUfgc8jovL8E4JHgvTOExa_cEbeA1a73gO4S8FwZxwQvZHIoCxGYkfIVKR9T-5TgRJvRhCK-_zT1zra4Quiw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "dark mode"
+      ],
+      "status": "inbox",
+      "date": "2026-12-10",
+      "added": "2026-12-11",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "niall-hodson-66ac5e",
       "title": "Niall Hodson",
       "url": "https://minimal.gallery/niall-hodson/",
