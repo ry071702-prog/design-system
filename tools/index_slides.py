@@ -8,7 +8,7 @@ index_slides.py — これまで作成したスライド(pptx / key)を走査し
 タイトルは python-pptx で取得 (失敗時はファイル名で代替)。
 
 使い方:
-  python3 tools/index_slides.py            # 既定で ~/Downloads を走査
+  python3 tools/index_slides.py            # 既定で ~/Downloads と ~/50_資料 を走査
   python3 tools/index_slides.py ~/Desktop  # 走査ルートを指定 (複数可)
 設定: config.local.json の slidesRoots(配列) があればそれを既定にする。
 """
@@ -30,7 +30,8 @@ def load_roots(argv):
             r = (json.load(f) or {}).get("slidesRoots")
             if r:
                 return [os.path.expanduser(x) for x in r]
-    return [os.path.expanduser("~/Downloads")]
+    # 書き出しは Downloads 直下  番号フォルダは 2026-10-28 に ~/50_資料 へ移した
+    return [p for p in (os.path.expanduser("~/Downloads"), os.path.expanduser("~/50_資料")) if os.path.isdir(p)]
 
 
 def find_files(roots):
