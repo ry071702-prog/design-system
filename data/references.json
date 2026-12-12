@@ -2,6 +2,55 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "blond-1d3610",
+      "title": "BLOND",
+      "url": "https://minimal.gallery/blond/",
+      "shot": "https://iad.microlink.io/9BcGVlDd9kEsW2zYaM8hS38wZoYbdoZrj_BRwr1r91O24ik3ckX5a_hmH3kV02pUpjMrAWlEovK3XyOmm0yzwg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "unfiltrd-studio-bcbaac",
+      "title": "Unfiltrd Studio",
+      "url": "https://minimal.gallery/unfiltrd-studio/",
+      "shot": "https://iad.microlink.io/mSC8lV7gORg521IZ33TX1hEIp5T4_Ggo5MSLH9grALSyNwO8XTQWhKAHSHSht-aVeh01Iy2qXMKzw4Xuwl1Edg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-ahmet-bugra-avci-2d3a10",
+      "title": "Website Inspiration: Ahmet Bugra Avcilar",
+      "url": "https://onepagelove.com/ahmet-bugra-avcilar",
+      "shot": "https://iad.microlink.io/R7xJQ0yzq3LOhTaR7pVb8pZK4V6F62otf1V1dwLyt_TspuOmn_MFCB2gtcA4lM0i8bBYivve5tgSjJgDaTAjlw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "app developer"
+      ],
+      "status": "inbox",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "fabian-tjoe-a-on-acfde8",
       "title": "Fabian Tjoe-A-On",
       "url": "https://www.lapa.ninja/post/fabian-tjoe-a-on/",
