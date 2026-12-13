@@ -2,6 +2,55 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "candela-office-b0ade0",
+      "title": "Candela Office",
+      "url": "https://minimal.gallery/candela-office/",
+      "shot": "https://iad.microlink.io/o0WHT8_fruVFcHyskkY27tg-fInDnngtKRvaCwyQYlwaIKUKAax_gyzixpnI_iclw1W5inbgYeswjn6XRKidkg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-12",
+      "added": "2026-12-13",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "field-unit-f29734",
+      "title": "Field Unit",
+      "url": "https://minimal.gallery/field-unit/",
+      "shot": "https://iad.microlink.io/34WGHVYZKyL3-Js2S07SsOUunbO9_Z6GUz9ro4ym3ocXyoO0V3w_-O8OE0d3LQlmIX0XmZDPH6y5T3bjkOlOOg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-12",
+      "added": "2026-12-13",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-goalkeeper-cbed07",
+      "title": "Website Inspiration: Goalkeeper",
+      "url": "https://onepagelove.com/goalkeeper",
+      "shot": "https://iad.microlink.io/evFiWXvO-dwwC8viSJ3bLZIPUGjLeBvrQolCVOZamuy7A3N_-4E4Jqew76um3MpIoEOIbg6iCUg88IsPDVPokQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "artificial intelligence (ai)"
+      ],
+      "status": "inbox",
+      "date": "2026-12-12",
+      "added": "2026-12-13",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "blond-1d3610",
       "title": "BLOND",
       "url": "https://minimal.gallery/blond/",
