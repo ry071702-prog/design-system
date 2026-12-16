@@ -2,6 +2,104 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "ryodgie-831679",
+      "title": "Ryodgie",
+      "url": "https://minimal.gallery/ryodgie/",
+      "shot": "https://iad.microlink.io/NLbgnUvjEd-5QxHNguMD-7QfoPbqOKcvzOP3mNe4axdHuwRSg8Exd3pjXkNgEKAuAs5mNygdOc_plUhU2dtj5w.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "chris-halaska-9d5ee1",
+      "title": "Chris Halaska",
+      "url": "https://minimal.gallery/chris-halaska/",
+      "shot": "https://iad.microlink.io/dl9FNFYpWI6hgL03omP-PXY-QNO4CaWFlkgYV4FUZbEpoFyUHebpzr3K2uf4mPoigT5M7iTHQ5ZN1rRsKe3jYA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-aveen-4d20ca",
+      "title": "Website Inspiration: Aveen",
+      "url": "https://onepagelove.com/aveen",
+      "shot": "https://iad.microlink.io/GoXjP31cSv7ODaxhjvyE70hJk2LFx8aaA3aRrQNw9WUGIhFDXWAkwR6eyidErh28kCPkXJBTQ7jUQYbHRtwzTQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "blurred background"
+      ],
+      "status": "inbox",
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "beamroom-08e20e",
+      "title": "Beamroom",
+      "url": "https://minimal.gallery/beamroom/",
+      "shot": "https://iad.microlink.io/WZeId5ahZtpSta4TrrFZvyAO9KWMQ55oXdZLlEQKgNSCzssjr-CVyW3vlUySkhpy_6HMs4BO63bizPYgdulbhA.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "e-commerce"
+      ],
+      "status": "inbox",
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "frank-bach-5203ac",
+      "title": "Frank Bach",
+      "url": "https://minimal.gallery/frank-bach/",
+      "shot": "https://iad.microlink.io/N_fvV8iZckFW4ImZV6wZddLDYz_VL3562ounAxiMiWhmEgshmS2DQqc3Npr-BwGB7B9bzDc0RCzagqvZpHRKgg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-sybiosme-2aa5a7",
+      "title": "Website Inspiration: Sybiosme",
+      "url": "https://onepagelove.com/sybiosme",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "brand identity"
+      ],
+      "status": "inbox",
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
       "id": "enroute-c14a86",
       "title": "Enroute",
       "url": "https://minimal.gallery/enroute/",
