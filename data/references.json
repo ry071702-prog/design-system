@@ -2,6 +2,97 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "kai-tamaki-50a56b",
+      "title": "Kai Tamaki",
+      "url": "https://minimal.gallery/kai-tamaki/",
+      "shot": "https://iad.microlink.io/Ikeoko2yBiOpGVp8xkKOr87FAiblsL1Y50fwjBctPOQlwTBa-PX91qPx403cE6-r4HsiK8Li0YFMHh-Wy2Wc9A.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "julie-richoz-74cfac",
+      "title": "Julie Richoz",
+      "url": "https://minimal.gallery/julie-richoz/",
+      "shot": "https://iad.microlink.io/Rbey_CYrc4OAUBFBSxOcoYp4FqR67p5K4FVJih1BpY1AshYjgXhzRyh-KtsLkFpjFlEiUGqEC890EPiEkwXzbg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "personal"
+      ],
+      "status": "inbox",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-edge-drop-d5024f",
+      "title": "Website Inspiration: Edge Drop",
+      "url": "https://onepagelove.com/edge-drop",
+      "shot": "https://iad.microlink.io/oqpj3J5H2-mfuGLLR9rsXNhVusvsbq8dEmZ6glIjrYTLAtEqICI30TQwSlcejci7YrYEU2pI2rBsg5PSkfzy8Q.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "copy to clipboard"
+      ],
+      "status": "inbox",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "speko-2eb95e",
+      "title": "Speko",
+      "url": "https://www.lapa.ninja/post/speko/",
+      "shot": "https://iad.microlink.io/DM6yoZHKtqEML5ZqqzwuPv-bj49ch8DoYDFIbyDRp7qwE3jxHAyUaALbUAvvBmulBwSX1Yg0C5FEWgRXkBGDsw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-13",
+      "added": "2026-12-17",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "propagande-fb1583",
+      "title": "Propagande",
+      "url": "https://www.lapa.ninja/post/propagande/",
+      "shot": "https://iad.microlink.io/JoJHmIyHtD2Nv3L1rLC_MqzfSt84tHiWFaHRZQEDmwugbL5jbv_cqReq-nsWlrb-ChH-Lomrggn57EPs3_jdUg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-13",
+      "added": "2026-12-17",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "plyed-e30631",
+      "title": "Plyed",
+      "url": "https://www.lapa.ninja/post/plyed/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-13",
+      "added": "2026-12-17",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "ryodgie-831679",
       "title": "Ryodgie",
       "url": "https://minimal.gallery/ryodgie/",
