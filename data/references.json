@@ -2,6 +2,97 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "atmos-e45c2f",
+      "title": "Atmos",
+      "url": "https://minimal.gallery/atmos/",
+      "shot": "https://iad.microlink.io/CpcGoOO8hPVc2I9kaIvlWxVCABnkRwTiqFczFikXxYW3zEznuAVTsBoyy-dlMpFss1Wy8DeI1lVO_pJd7lyktw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "magazine"
+      ],
+      "status": "inbox",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "studio-yann-do-8d893e",
+      "title": "Studio Yann Do",
+      "url": "https://minimal.gallery/studio-yann-do/",
+      "shot": "https://iad.microlink.io/1lq9VZCshDvn0ga1EjHz_uAdll1qhSTIxk0RSSj_HG3SRSMz-qLTqmMeVqw93muB4qeia5HrX-E_6sNxYck6Ig.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-ofici-2cda9d",
+      "title": "Website Inspiration: Ofici",
+      "url": "https://onepagelove.com/ofici",
+      "shot": "https://iad.microlink.io/28jspsbH3SI78hOu0SZa9kCQSAxTpClytAmsZaLUaTHEjXTaheyAQZ3p7mp44OyJ8YsLnXX88oBhZoGhBhsWUg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "artificial intelligence (ai)"
+      ],
+      "status": "inbox",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "opacity-2d6799",
+      "title": "Opacity",
+      "url": "https://www.lapa.ninja/post/opacity/",
+      "shot": "https://iad.microlink.io/cf9-Lv4fapmFh7c06szkYHI-i1XtZCXqODmNiMBvYbykcxgYdFIzw-mgVlX2QWrnGTpGXlXdbp4rmY3HjNWn5g.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-13",
+      "added": "2026-12-18",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "notion-211c64",
+      "title": "Notion",
+      "url": "https://www.lapa.ninja/post/notion-6/",
+      "shot": "https://iad.microlink.io/-JqcY-TCHJWAyhP-9W8njaCD9yb1M-ul0ySqan43uzKkoP1UPScmcLiyG6fjK77WEvcR02Ge-ZbQnocxJ_bCFQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-13",
+      "added": "2026-12-18",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "netlify-084fa7",
+      "title": "Netlify",
+      "url": "https://www.lapa.ninja/post/netlify-3/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-13",
+      "added": "2026-12-18",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "kai-tamaki-50a56b",
       "title": "Kai Tamaki",
       "url": "https://minimal.gallery/kai-tamaki/",
