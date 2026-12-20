@@ -2,6 +2,94 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "mathi-inc-d14d45",
+      "title": "mathi Inc.",
+      "url": "https://minimal.gallery/mathi/",
+      "shot": "https://iad.microlink.io/nQW0eKXwoQDf80xdqkq2Um2oQuGWbw8QhVp6XZ4LKOkD8uxWBKukp9UKLPC7KP6d1viHwWn-hsu1k1eEu4yPmQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-20",
+      "added": "2026-12-20",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "vaadigm-0b4798",
+      "title": "Vaadigm",
+      "url": "https://minimal.gallery/vaadigm/",
+      "shot": "https://iad.microlink.io/PIDE6AKofCyCedz031aDnnW8SPo7GjIMOytw3T6fB-EjyAH4c9eTMll3W3iREDL2x50S72fAQ4aMSD6Gf_4x_A.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-19",
+      "added": "2026-12-20",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "discography-d1bedc",
+      "title": "Discography",
+      "url": "https://minimal.gallery/discography/",
+      "shot": "https://iad.microlink.io/fe6uv3l_2QSAc_tdE7-di-lqHV9UKDNABX62l6C9Z1Bk3Ay4JsxvcWAQjJcqj_E2zxfh7WYTjfPl7ybWtgjI-w.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-19",
+      "added": "2026-12-20",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "monolayer-8c0777",
+      "title": "monolayer",
+      "url": "https://www.lapa.ninja/post/monolayer/",
+      "shot": "https://iad.microlink.io/n9MdG_LyHZFjqhCzwMRF2mXs_JPk1tfTG99OgOZcZAZCc5ociNa60-8O5PKNyHPwNvVMj22Z6nTzpTmDHtCr8A.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-19",
+      "added": "2026-12-20",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "zero-1d22da",
+      "title": "Zero",
+      "url": "https://www.lapa.ninja/post/zero-4/",
+      "shot": "https://iad.microlink.io/78y3QlZjtSPKz-4p-rLELivvS6vjlCbKEnj0ZEVyiGaO5LJevZ_q6BHcEeWkPRYu4RXuNpQTqeZxzS-Hq0ugpg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-19",
+      "added": "2026-12-20",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "matteron-831957",
+      "title": "Matteron",
+      "url": "https://www.lapa.ninja/post/matteron/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-19",
+      "added": "2026-12-20",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "atmos-e45c2f",
       "title": "Atmos",
       "url": "https://minimal.gallery/atmos/",
