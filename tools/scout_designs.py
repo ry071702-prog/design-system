@@ -113,6 +113,15 @@ def ensure_dify(cfg, wait=300, interval=15):
     if dify_ready(cfg):
         return True
     print("[ds-scout] Dify が応答しない  OrbStack を起こして待つ", file=sys.stderr)
+    helper = os.path.expanduser("~/.local/bin/dify-local")
+    local = cfg.get("difyBaseUrl", "").rstrip("/") in ("http://localhost/v1", "http://127.0.0.1/v1")
+    if local and os.access(helper, os.X_OK):
+        try:
+            subprocess.run([helper, "ensure"], check=True, timeout=300, stdout=subprocess.DEVNULL)
+            if dify_ready(cfg):
+                return True
+        except (OSError, subprocess.SubprocessError):
+            print("[ds-scout] Dify の起動を確認できないため既存の待機処理へ移ります", file=sys.stderr)
     subprocess.run(["open", "-g", "-a", "OrbStack"], check=False)
     deadline = time.time() + wait
     while time.time() < deadline:
