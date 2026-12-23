@@ -2,6 +2,99 @@
   "$schema-note": "ライブラリ画面の描画ソース。1エントリ = 世の中の良いデザイン1件。status は inbox(収集) / promoted(tokens.css へ還元済み)。library.html の追加フォームで雛形を生成できる。",
   "references": [
     {
+      "id": "cedar-creative-c1a246",
+      "title": "Cedar Creative",
+      "url": "https://minimal.gallery/cedar-creative/",
+      "shot": "https://iad.microlink.io/a9JbiY4_RrXvH_t_NZI_Pjjag1qnQoVh3W5Kudnsa1sAsMSkplUfqqnKL-o3at7scf5IBQt-HpDzG38hYmybbw.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "agency"
+      ],
+      "status": "inbox",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "website-inspiration-dā-art-lab-ident-95de68",
+      "title": "Website Inspiration: Dā Art Lab Identity",
+      "url": "https://onepagelove.com/da-art-lab-identity",
+      "shot": "https://iad.microlink.io/I3TVAx2eDSxuJ9GvNOQwDDNkRtL7aAow6JsZMgqhhWxnuXHtOKR5-aERYBrrLouz2UhVKWHweJDLnznTJbRosg.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "inspiration",
+        "animations"
+      ],
+      "status": "inbox",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "source": "One Page Love",
+      "auto": true
+    },
+    {
+      "id": "audienceful-fcb950",
+      "title": "Audienceful",
+      "url": "https://minimal.gallery/audienceful/",
+      "shot": "https://iad.microlink.io/MzGGrQSPtSoVIJ2F9qgCUMNuOQq2SmkvE0eP_oAqUqzB_cULd3eC_QVPgXE0dw2KhapO5_Ohpq_uAVldCPDWTQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "ai"
+      ],
+      "status": "inbox",
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "mario-alcalá-713368",
+      "title": "Mario Alcalá",
+      "url": "https://minimal.gallery/mario-alcala/",
+      "shot": "https://iad.microlink.io/t4V5SYGjNQeE6V4K-l18rtdgwxdhF2wRr3s5AtaqOTu437bta6kXyP5rEXD_d09A6GPMWXgKqr9zaY2sqlej-A.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [
+        "portfolio"
+      ],
+      "status": "inbox",
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "source": "minimal.gallery",
+      "auto": true
+    },
+    {
+      "id": "ideogram-9edcd2",
+      "title": "Ideogram",
+      "url": "https://www.lapa.ninja/post/ideogram/",
+      "shot": "https://iad.microlink.io/_qIhBy7wi8BeUUDVz5UZyk9fPM4DiJHBnCGbKAHyErOkEwxv29leovvkUUn7H6T_EGadXvY-G6Ur8afy-cTXYQ.png",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
+      "id": "dwell-13f460",
+      "title": "Dwell",
+      "url": "https://www.lapa.ninja/post/dwell/",
+      "shot": "",
+      "whatsGood": "",
+      "extract": "",
+      "tags": [],
+      "status": "inbox",
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "source": "Lapa Ninja",
+      "auto": true
+    },
+    {
       "id": "recollect-8f1256",
       "title": "Recollect",
       "url": "https://www.lapa.ninja/post/recollect/",
